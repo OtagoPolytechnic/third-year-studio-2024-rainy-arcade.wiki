@@ -1,5 +1,5 @@
 * Floor to top 1705
-* Bottom to top 1995
+* Bottom to top 995
 * Front to back 1725
 * Front to back from bottom of screen panel 570
 * front to back top of screen panel 525
@@ -9,4 +9,4 @@
 * Controller panel 160 back
 * Bottom to controller 340
 * Across top back to front 505
-* Wheels to ottom 720
+* Wheels to bottom 710
