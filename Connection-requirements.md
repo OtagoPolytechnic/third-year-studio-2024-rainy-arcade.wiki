@@ -1,0 +1,1 @@
+Adding an AP would give us the ability to remote connect in and keep the PC running the games off of the network. This would allow for secure connections and less moving around to physically access the machine.
