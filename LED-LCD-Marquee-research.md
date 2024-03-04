@@ -1,1 +1,0 @@
-This is where you will find all of my research I have put into finding a suitable LED Marquee display or equivalent. 
