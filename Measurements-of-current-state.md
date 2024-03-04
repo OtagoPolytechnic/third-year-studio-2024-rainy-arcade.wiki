@@ -1,0 +1,12 @@
+Floor to top 1705
+Bottom to top 1995
+Front to back 1725
+Front to back from bottom of screen panel 570
+front to back top of screen panel 525
+Across the top 845
+Side of cabinet into the screen 150
+Top to the bottom of screen panel 635
+Controller panel 160 back
+Bottom to controller 340
+Across top back to front 505
+Wheels to ottom 720
