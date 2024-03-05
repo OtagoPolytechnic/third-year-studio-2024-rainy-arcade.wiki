@@ -13,3 +13,5 @@ https://pixelcade.org/api/
 ![pixelcade-lcd-architecture-sm](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/45855d30-a895-48bc-b7e0-2f66be7a3cba)
 
 Idea https://www.cmdprint.co.nz/shop/digital-displays/The+Shelf+Talker.html
+
+Shelf displays are wide across and not very tall. This could be a good solution for a more price-friendly but still fully programmable display.
