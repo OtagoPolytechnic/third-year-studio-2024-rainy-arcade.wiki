@@ -11,3 +11,5 @@ Pixelcade creates and sells their own marquee LED/LCD signs. They also have open
 https://pixelcade.org/api/
 ![pixelcade-led-architecture-sm](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/90418004-6d1d-4f1b-b414-32b4eccd7839)
 ![pixelcade-lcd-architecture-sm](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/45855d30-a895-48bc-b7e0-2f66be7a3cba)
+
+Idea https://www.cmdprint.co.nz/shop/digital-displays/The+Shelf+Talker.html
