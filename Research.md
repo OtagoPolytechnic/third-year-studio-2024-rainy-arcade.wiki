@@ -1,1 +1,1 @@
-https://hackaday.com/2023/05/11/a-4-player-arcade-hidden-inside-a-coffee-table/
+https://retromash.com/2016/02/09/building-a-home-arcade-machine-part-3-cabinet-design/
