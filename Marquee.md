@@ -1,3 +1,10 @@
+# Goals
+
+# Coding
+
+# What we are using
+
+# Research
 This is where you will find all the research we have put into finding a suitable LED Marquee display or equivalent. 
 
 Our product owner requested a LED marquee-style type of light or screen at the top of the machine. 
