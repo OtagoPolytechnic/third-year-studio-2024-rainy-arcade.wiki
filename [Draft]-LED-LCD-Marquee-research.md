@@ -1,4 +1,4 @@
-This is where you will find all of my (Samantha's) research I have put into finding a suitable LED Marquee display or equivalent. 
+This is where you will find all the research we have put into finding a suitable LED Marquee display or equivalent. 
 
 Our product owner requested a LED marquee-style type of light or screen at the top of the machine. 
 Research into this is to discover one of the main two things
