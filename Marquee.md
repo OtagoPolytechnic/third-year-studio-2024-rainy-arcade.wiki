@@ -2,6 +2,8 @@
 
 # Coding
 
+# Wiring diagram
+
 # What we are using
 
 # Research
