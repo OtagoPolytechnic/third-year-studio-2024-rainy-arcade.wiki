@@ -1,3 +1,5 @@
+This is no longer needed as we will be supplying a new cabinet. 
+
 * Floor to top 1705
 * Bottom to top 995
 * Front to back from bottom of screen panel 570
