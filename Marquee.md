@@ -1,12 +1,12 @@
 # Goals
-The goal is to come up with an idea that we can present to the product owner with a customizable LED/LCD marquee.\
+The goal is to come up with an idea that we can present to the product owner with a customizable LED/LCD marquee./
 
 # Coding
 tbc\
 # Wiring diagram
 tbc\
 # Research
-This is where you will find all the research we have put into finding a suitable LED Marquee display or equivalent.\
+This is where you will find all the research we have put into finding a suitable LED Marquee display or equivalent./
 Our product owner requested a LED marquee-style type of light or screen at the top of the machine.\
 Research into this is to discover one of the main two things.\
 1. Physical gear - Cost, how hard it is to acquire?
