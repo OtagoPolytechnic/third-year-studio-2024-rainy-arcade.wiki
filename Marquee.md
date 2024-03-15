@@ -6,6 +6,10 @@ tbc
 # Wiring diagram
 tbc
 # Research
+
+https://hackaday.io/project/27106-internet-controllable-led-message-marquee
+This is the prototype I will be using in this project. We have red panels already assembled.
+
 This is where you will find all the research we have put into finding a suitable LED Marquee display or equivalent.\
 Our product owner requested a LED marquee-style type of light or screen at the top of the machine.\
 Research into this is to discover one of the main two things.
@@ -18,6 +22,5 @@ https://pixelcade.org/api/
 ![pixelcade-led-architecture-sm](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/90418004-6d1d-4f1b-b414-32b4eccd7839)
 ![pixelcade-lcd-architecture-sm](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/45855d30-a895-48bc-b7e0-2f66be7a3cba)
 
-Idea https://www.cmdprint.co.nz/shop/digital-displays/The+Shelf+Talker.html
-
+Idea https://www.cmdprint.co.nz/shop/digital-displays/The+Shelf+Talker.html\
 Shelf displays are wide across and not very tall. This could be a good solution for a more price-friendly but still fully programmable display.
