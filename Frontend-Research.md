@@ -2,4 +2,6 @@
 
 ## Launch Game
 
-From my research we will be able to launch our games using a bat script and an API post request running locally
+From my research we will be able to launch our games using a bat script and an API post request running locally.
+We will need to use the child process node module to execute a .bat file.
+Then we will pass in the name of the game for the bat to execute with the post request.
