@@ -1,5 +1,8 @@
 https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
 
+https://parafait.com/blog/rfid-solutions-for-fecs-arcades/
+
+**Library for RFID** : https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
 
 1. User Authentication and Access Control
 * RFID for Players: Players can use RFID tokens as a means of identification and access control. Each player gets a unique RFID token that can be used to log into the arcade machine, allowing the system to track their scores, game progress, and credits.
@@ -26,6 +29,6 @@ Implementation Considerations
 * Security: Ensure that the RFID system is secure, protecting user data and preventing unauthorized access or fraud.
 * User Interface: Design the arcade machines’ user interface to seamlessly integrate with RFID functionality, ensuring a user-friendly experience.
 
-**Library for RFID** : https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
+
 
 
