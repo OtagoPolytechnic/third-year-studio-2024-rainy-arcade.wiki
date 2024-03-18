@@ -27,3 +27,5 @@ Implementation Considerations
 * User Interface: Design the arcade machines’ user interface to seamlessly integrate with RFID functionality, ensuring a user-friendly experience.
 
 **Library for RFID** : https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
+
+
