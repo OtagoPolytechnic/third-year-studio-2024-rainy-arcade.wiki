@@ -25,3 +25,5 @@ Implementation Considerations
 * Software Integration: Develop or integrate software that can communicate with the RFID system to handle authentication, payments, progress tracking, and analytics.
 * Security: Ensure that the RFID system is secure, protecting user data and preventing unauthorized access or fraud.
 * User Interface: Design the arcade machines’ user interface to seamlessly integrate with RFID functionality, ensuring a user-friendly experience.
+
+**Library for RFID** : https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
