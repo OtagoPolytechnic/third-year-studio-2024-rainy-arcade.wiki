@@ -9,4 +9,6 @@ Then we will pass in the name of the game for the bat to execute with the post r
 _Alternative_
 https://stackoverflow.com/questions/3152482/running-exe-from-javascript
 
-Launch straight into an exe from javascript without api
+"Deprecated"
+
+Launch straight into an exe from javascript without API
