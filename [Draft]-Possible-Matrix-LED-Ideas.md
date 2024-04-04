@@ -6,7 +6,7 @@ To tray and get an Arduino to receive serial data and output it to a matrix of W
 
 ## Coding
 
-The code receives two different strings from the serial ports. The colour string starts with a C# and the text begins with T. The C# and T are removed from the string before proceeding. If the Serial string does not begin with either then it is ignored.
+The code receives two different strings from the serial ports. The colour string starts with a C# (eg. C#FF00BA) and the text begins with T. The C# and T are removed from the string before proceeding. If the Serial string does not begin with either then it is ignored.
 The colour string must proceed first otherwise the text displayed will be the colour of the last string displayed.
 
 ## Research
