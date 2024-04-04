@@ -18,7 +18,8 @@ The colour string must proceed first otherwise the text displayed will be the co
 
 There are multiple sites doing something similar but nothing combined. The goal is to combine different sources into a project that will work.
 
-
-# For the F3.75-MS-16S-V1.3
+<strike>
+For the F3.75-MS-16S-V1.3
 
 - https://hackaday.io/project/27106-internet-controllable-led-message-marquee
+</strike>
