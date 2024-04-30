@@ -1,6 +1,11 @@
-**IDEA!**
+# Finished 3D Model drawings
+![320395274-d9311408-2a28-422c-a4fa-50589ba5b3a3](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/1606d58b-1092-4671-9a81-22a940c72a4e)
 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/34b1e161-78ce-4714-8765-e0399b454bb5)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/d854505a-f9ad-4aa3-99ae-bd2a2dbe2fe1)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/73ec5a34-3be2-4a13-bbe1-4be7d5adf9c1)
 
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/28
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/bebdf1ff-f37e-48fb-973b-6137f0c4e2cd)
 
