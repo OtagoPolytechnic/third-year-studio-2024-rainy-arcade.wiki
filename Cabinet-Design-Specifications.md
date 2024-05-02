@@ -46,10 +46,10 @@ Accessibility is key; the design must ensure that all components are easily acce
 
 ## Design Considerations
 
-### User Experience: Ensure the cabinet is user-friendly, with controls and ports within easy reach.
-### Maintenance: Design for easy maintenance and upgrades, with components that can be easily replaced or serviced.
-### Safety: Include safety features to prevent overheating and electrical hazards.
-### Durability: Use robust materials capable of withstanding frequent use.
+* User Experience: Ensure the cabinet is user-friendly, with controls and ports within easy reach.
+* Maintenance: Design for easy maintenance and upgrades, with components that can be easily replaced or serviced.
+* Safety: Include safety features to prevent overheating and electrical hazards.
+* Durability: Use robust materials capable of withstanding frequent use.
 
 
 
