@@ -1,4 +1,4 @@
-# Rainy Arcades Studio 5/6 
+# Rainy Arcades Studio 5/6 GitHub Guidelines.
 
 ## Issues
 Make sure issues have a clear title, a good description and have been added to the project board.\
