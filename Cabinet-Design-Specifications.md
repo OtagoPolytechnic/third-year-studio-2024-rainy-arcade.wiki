@@ -7,9 +7,6 @@
 
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/28
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/bebdf1ff-f37e-48fb-973b-6137f0c4e2cd)
-
-
 # Objective
 The goal is to design and construct a versatile, user-friendly arcade game cabinet that can easily accommodate a standard PC, ensuring easy maintenance, good ventilation, and user accessibility. This cabinet will cater to the entertainment needs of polytechnic students with a focus on durability and ease of use.
 
@@ -50,6 +47,9 @@ Accessibility is key; the design must ensure that all components are easily acce
 * Maintenance: Design for easy maintenance and upgrades, with components that can be easily replaced or serviced.
 * Safety: Include safety features to prevent overheating and electrical hazards.
 * Durability: Use robust materials capable of withstanding frequent use.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/bebdf1ff-f37e-48fb-973b-6137f0c4e2cd)
+
 
 
 
