@@ -1,4 +1,3 @@
-# GitHub Guidelines
 # Rainy Arcades Studio 5/6 
 
 ## Issues
