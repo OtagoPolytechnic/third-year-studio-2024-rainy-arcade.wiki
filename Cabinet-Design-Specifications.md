@@ -26,9 +26,9 @@ Adequate venting must be installed to prevent overheating, ensuring the longevit
 ## Connectivity
 
 The design should prioritize minimal connections to reduce the risk of breakage.
-### Ports Accessibility:
+* Ports Accessibility:
 At least four USB ports should be easily accessible for peripherals such as controllers and USB drives.
-### HDMI ports: need to be of high quality and should include a way to output to an external display easily.
+* HDMI ports: need to be of high quality and should include a way to output to an external display easily.
 All connections, including the power supply, should be located at the back for a neat setup and easy accessibility.
 
 ## Display
