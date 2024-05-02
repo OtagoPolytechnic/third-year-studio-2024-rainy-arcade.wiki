@@ -11,6 +11,6 @@ https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/3
 
 ## Controller holders/stands/arms
 Documented in the following issues:\
-https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/49
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/49 \
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/42
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/774d1e49-aefb-4b4f-bbde-90bd9ab7607b)
