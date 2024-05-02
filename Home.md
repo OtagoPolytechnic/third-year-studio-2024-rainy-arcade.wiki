@@ -6,7 +6,8 @@ Make sure issues have a clear title, a good description and have been added to t
 Link a milestone (user story) if there is one (Try to think of one if there isn't already one!).\
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/d7fa45e0-23cd-4f53-9399-4d05d58adf15)
 **Make sure completed issues are closed with relevant comments and evidence.** This includes if the issue is no longer going to be worked on.\
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/49696411-6762-48a5-acb5-4354c7db005f)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/49696411-6762-48a5-acb5-4354c7db005f)\
+Link code and pull requests to open issues so it is easy to keep track of them.
 
 ## Milestones (User stories)
 We are using the milestones features to write user stories. The description can elaborate on the intention of the user story and have who wrote it as there are no indicators otherwise. There are a lot of issues that have been moved over there.
