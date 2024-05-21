@@ -1,4 +1,4 @@
-"""import subprocess
+```import subprocess
 import time
 import glob
 
@@ -66,4 +66,4 @@ else:
         input_device = find_control_line(file_path)
         if input_device:
             load_profile(input_device)
-"""
+```
