@@ -1,4 +1,4 @@
-`const handleZipFileChange = (event) => {const file = event.target.files[0];if (file) {setZipFile(file);}};const handleImageFileChange = (event) => {const file = event.target.files[0];if (file) {setImageFile(file);}};`
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677440/ea447420-5fca-4e58-b798-053a81ef2be5)
 
 
 ### Description:
