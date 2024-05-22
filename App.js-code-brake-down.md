@@ -1,16 +1,4 @@
-`const handleZipFileChange = (event) => {
-    const file = event.target.files[0];
-    if (file) {
-        setZipFile(file);
-    }
-};
-
-const handleImageFileChange = (event) => {
-    const file = event.target.files[0];
-    if (file) {
-        setImageFile(file);
-    }
-};`
+`const handleZipFileChange = (event) => {const file = event.target.files[0];if (file) {setZipFile(file);}};const handleImageFileChange = (event) => {const file = event.target.files[0];if (file) {setImageFile(file);}};`
 
 
 ### Description:
