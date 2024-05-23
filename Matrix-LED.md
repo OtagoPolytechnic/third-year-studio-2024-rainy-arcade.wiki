@@ -12,6 +12,10 @@ The colour string must proceed first otherwise the text displayed will be the co
 ## Progress
 ![20240328_141611](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/41d65dc5-a205-4d2c-bfe1-064890db64c4)
 
+
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/17f17998-0a13-4b41-be2b-eb0682533d9d
+
+
 ## Research
 
 - https://github.com/AaronLiddiment/LEDText
