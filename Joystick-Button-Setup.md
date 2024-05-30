@@ -12,6 +12,8 @@ To map the joystick and buttons to keyboard buttons or a mouse, download [Antimi
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/0ed4b623-7d7e-4765-b5c8-9ad7d631759d)
 
+# Configuration
+
 ## Issues found
 
 AntiMicroX is a very cool, open source piece of software to use but it is extremely unreliable to use consistently. It often reloads profiles whenever it feels like it and writing scripts for it included very weird workarounds such as killing it to clear and reload the second profile.
