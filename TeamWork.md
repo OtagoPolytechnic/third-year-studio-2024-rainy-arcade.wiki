@@ -11,3 +11,6 @@ Sam -
 Tom - 
 
 Jackson - 
+
+
+### What left and needs to be finished before the PDR week
