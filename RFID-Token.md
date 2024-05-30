@@ -7,3 +7,8 @@ Use Arduino [RFID](https://www.jaycar.co.nz/duinotech-arduino-compatible-rfid-re
 
 Hardware Requirements for RFID Module in arcade's 
 
+### Disabling the lock screen
+
+* In Order to make the password work, the lock screen had to be disabled using the registry.
+ 
+https://petri.com/disable-windows-10-lock-screen/ 
