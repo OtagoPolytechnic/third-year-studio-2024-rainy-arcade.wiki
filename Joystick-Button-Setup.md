@@ -14,6 +14,8 @@ To map the joystick and buttons to keyboard buttons or a mouse, download [Antimi
 
 # Configuration
 
+
+
 ## Issues found
 
 AntiMicroX is a very cool, open source piece of software to use but it is extremely unreliable to use consistently. It often reloads profiles whenever it feels like it and writing scripts for it included very weird workarounds such as killing it to clear and reload the second profile.
