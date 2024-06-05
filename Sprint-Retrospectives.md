@@ -38,8 +38,14 @@
 #### General Ideas-
 
 # Sprint 6 Retrospective
-#### Teamwork - 
-#### Processes - 
-#### Improvements - 
-#### Anything else to mention about Teamwork that is not covered-
-#### General Ideas-
+#### Teamwork - AT the end of week 12, everyone get their features working and no more issues are to be created. 
+#### Processes - Clear all the issues that are completed. 
+#### Improvements - Focus should be on tidying up and organising our project so far. 
+#### Feedbacks - Wiki pages needs more explanation and needs to be organized. 
+
+
+
+
+_Note: Elise wanted a poster for Arcade project, needs to be a team discussion on this._
+
+ 
