@@ -5,16 +5,8 @@ This document provides a step-by-step guide to understanding, setting up, and us
 
 ### Wiring Diagram
 
-Connect the MFRC522 RFID Reader to the Arduino as follows:
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/01b562b8-1153-4d90-a0c8-3f12caba66f4)
 
-SDA (SS) -> Pin 10
-SCK -> Pin 13
-MOSI -> Pin 11
-MISO -> Pin 12
-IRQ -> Not connected
-GND -> GND
-RST -> Pin 5
-3.3V -> 3.3V
 
 ### Setup Instructions
 1. Install Arduino IDE:
