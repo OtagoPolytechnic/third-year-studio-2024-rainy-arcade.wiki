@@ -1,4 +1,4 @@
-### Ending week 12
+## Ending week 12
 
 Ramandeep kaur -  All of us have been working on our parts and focused to get the desired outputs and by the end of week 12, I have achieved the feature of RFID which has been tested with the Arcade machine and now we are able to unlock the screen with our Student ID's. 
 
