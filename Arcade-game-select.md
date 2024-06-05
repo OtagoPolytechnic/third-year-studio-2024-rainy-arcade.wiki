@@ -50,8 +50,6 @@ The original Carousel looked great with the CSS content tag but would not displa
 
 The carousel was ditched and rebuilt from the ground up, backend first. It has no current animations, and the game images are hardcoded. the future feature is to have the menu and images auto-populate when a new game is uploaded. 
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/1edf2366-1c0f-491a-b125-5580f107f74c)
-
 ## Code and Features
 
 The code is split into several pages. the file is in the source labelled "react-arcade". this is run as a front end with npm run start. It reads the games from the "move" folder in the root.
@@ -66,4 +64,32 @@ button contains the method to launch the games.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/cbf5c05d-4c54-490d-a397-626222030ba9)
 
+### Carousel.jsx
+Carousel contains the current hardcoded images:
 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/c2d64b7b-e242-4ba7-a5f9-70a0c1cc3345)
+
+The array containing the games:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/fa9d8252-ccfa-4d37-85ef-14d8e7b6b9f0)
+
+
+The currently selected game path:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/e96d30b3-313a-4009-a287-a1c78c2d4548)
+
+The key presses:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/c8782a30-fe90-4631-97a3-8ac67ba2b9b9)
+
+and the display itself.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/46a642d7-8ea7-427e-a2c7-4f46b2edb5e9)
+
+The buttons are included but are actually hidden for the design. They function as buttons should but have no visual element.  
+
+### Game-Item.jsx and Game.jsx
+
+These files contain the required info for the games.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/ea9faece-b882-4a87-b9e9-8609f1a1e0cb)
