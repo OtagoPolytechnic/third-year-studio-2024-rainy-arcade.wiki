@@ -95,22 +95,7 @@ In order to make the password work seamlessly, the lock screen needs to be disab
 * For detailed instructions, refer to this: https://petri.com/disable-windows-10-lock-screen/
 
 
-#### Here's a visual representation of the wiring:
-+--------------------------------------+
-| MFRC522 RFID Reader                  |
-|                                      |
-| +--------+     +--------+            |
-| |        |     |        |            |
-| |   SDA  |---->|   Pin 10| Arduino   |
-| |   SCK  |---->|   Pin 13|           |
-| |   MOSI |---->|   Pin 11|           |
-| |   MISO |---->|   Pin 12|           |
-| |   GND  |---->|   GND   |           |
-| |   RST  |---->|   Pin 5 |           |
-| |  3.3V  |---->|   3.3V  |           |
-| |        |     |        |            |
-| +--------+     +--------+            |
-+--------------------------------------+
+
 
 
 
