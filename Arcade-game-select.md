@@ -1,0 +1,49 @@
+# Build, Style and CSS of the Arcades home menu look and functions
+
+## Design Approach
+
+The brief was to make a menu as the first point of contact for the user. This menu should clearly telegraph the current highlighted game, how to navigate the game, and how to play the game.
+
+The idea behind the design was a simple carousel that would accept joystick inputs to scroll left or right and would launch the game when pressing the start or enter button. Inspiration was from experiences playing the Playstation demo discs as well as an exploration of the current open-source arcade systems online, like CoinOps and Retropi.
+
+Styling was themed on the modern take of the "80s arcade" look, with plenty of neon and pseudo-3D images. There was a want to have it animated and functional. to have character of its own.   
+![92aee6fd-fa88-4e76-bc22-a52ccbe05197](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/c0540e03-a81d-4c07-bf04-c7e935b2bae0)
+![fe770e47-8e0b-4334-aa2e-84ff04d5fd85](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/34f37210-470b-4cbf-af20-5bc693ddff3f)
+
+There were a few premade carousel designs by they were very difficult to work with.
+https://codepen.io/jh3y/pen/PovoorJ
+
+Making the neon title in CSS proveddifficult to get the right look and was too time-consuming:
+
+![3d09864b-e0ec-4903-b1b4-6035b077a2f0](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/f6dc8d2d-23fc-4b79-9062-8967cd3ae527)
+
+So an image was made up in photoshop instead, It is a PNG so can be scaled without pixelation.
+
+![89b9dbb6-41e8-45b0-ad73-396c616198f7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/8bcc9d1c-e4bf-4ba8-939d-e018f3121e5f)
+
+![851f4d21-8a8b-472f-8b1b-0988bce4d68d](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/5661a1c2-3439-452b-81be-8b18a191203e)
+
+The original Carousel looked great with the CSS content tag but would not display any game information or allow for any resizing.
+
+![a8f8c085-0b32-456a-ae5e-84db6ec08a69](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/84fd75b1-04c9-408b-994a-194a9f62d8e0)
+
+![7314f2d0-ee57-4f54-ba4b-986da5e4a74e](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/d6913d2b-8f0b-46bc-9ba1-075865831740)
+
+![c6c45e64-19ce-47b4-8bcc-164e3e002562](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/64fbc166-a0eb-47f8-90fe-3af37e22ad51)
+
+![8c593351-243d-4616-9238-0cb13b2ab114](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/873067cd-1feb-4834-9ce7-fa6a5ef5abb9)
+
+![8213fc92-fbcd-40c0-b7a8-dce0544f5bcd](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/f505223c-ddeb-4365-b63f-267de26b175b)
+
+![77cbfe81-ea56-46d3-bf12-2eab1c0f7d4f](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/d7bda66a-6f11-49ef-a330-9beee62505ae)
+
+The carousel was ditched and rebuilt from the ground up, backend first. It has no current animations, and the game images are hardcoded. the future feature is to have the menu and images auto-populate when a new game is uploaded. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/1edf2366-1c0f-491a-b125-5580f107f74c)
+
+## Code and Features
+
+The code is split into several pages. the file is in the source labelled "react-arcade". this is run as a front end with npm run start. It reads the games 
+
+### 
+
