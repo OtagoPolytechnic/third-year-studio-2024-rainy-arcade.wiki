@@ -1,9 +1,17 @@
 # Build, Style and CSS of the Arcades home menu look and functions
 
-## Use
-To use the arcade, "react-arcade" must be run with "npm run start" in junction with "arcadebackend" (found in the root menu) which is run with "npm run dev". Upon boot, the front end will be windowed. This can be fullscreened with F11, or since the front end is a Progressive Web application, it can be popped out of the window into its own shorcut by clicking the small square with the arrow coming out it in the address bar.
+The Arcade system was built in windows with Visual Studio Code and React as a Progressive Web application. This allows it to be saved as a shortcut and run full screen instead of in browser. It has not been tested on other Operating Systems.
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/585b2e9f-2ae3-4eda-bb0c-d3359c3936af)
+"A [Progressive Web Application (PWA)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) is a web application that uses web browser APIs and features to make a cross-platform web app look like a Native one and bring the same experience. In other words, it is sort of a Native app that opens with the help of a browser. You can install it on the mobile home screen, access it offline, and receive push notifications. Among the most successful PWAs are Pinterest, Starbucks, Twitter Lite, The Washington Post, Forbes, and more.A [Progressive Web Application (PWA)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) is a web application that uses web browser APIs and features to make a cross-platform web app look like a Native one and bring the same experience. In other words, it is sort of a Native app that opens with the help of a browser. You can install it on the mobile home screen, access it offline, and receive push notifications. Among the most successful PWAs are Pinterest, Starbucks, Twitter Lite, The Washington Post, Forbes, and more." - [From inoxoft.com](https://inoxoft.com/blog/benefits-of-progressive-web-apps-pwa-advantages-and-disadvantages/) 
+
+## Use
+To use the arcade, either pull the project down to Visual Studio Code and use, code editor of choice, or gitbash from the containing files. Open a new terminal and run the terminal command "npm i". You will need two terminal windows, one in the "react-arcade" folder, and the second in the "arcadebackend" folder (found in the root menu).
+
+The "react-arcade" terminal command is "npm run start" and is used in junction with "arcadebackend" which is run with "npm run dev" from a second terminal. 
+
+Upon boot, the front end will be windowed. This can be fullscreened with F11, or since the front end is a Progressive Web application, it can be popped out of the window into its own shorcut by clicking the small square with the arrow coming out it in the address bar.
+
+![pwa_popout](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/e6e099cd-ae14-4d3b-b4e8-924dc4171af6)
 
 The user will select a maximum age rating and the menu will be populated. the objects can be scrolled left or right with both the arrow keys (joystick 2) and the "A" and "D" keys (joystick 1). Enter and its associated arcade button begin the game.
 
@@ -24,11 +32,7 @@ Styling was themed on the modern take of the "80s arcade" look, with plenty of n
 There were a few premade carousel designs by they were very difficult to work with.
 https://codepen.io/jh3y/pen/PovoorJ
 
-Making the neon title in CSS proveddifficult to get the right look and was too time-consuming:
-
-![3d09864b-e0ec-4903-b1b4-6035b077a2f0](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/f6dc8d2d-23fc-4b79-9062-8967cd3ae527)
-
-So an image was made up in photoshop instead, It is a PNG so can be scaled without pixelation.
+The neon title image was made up in photoshop. It is a PNG so can be scaled without pixelation.
 
 ![89b9dbb6-41e8-45b0-ad73-396c616198f7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/8bcc9d1c-e4bf-4ba8-939d-e018f3121e5f)
 
@@ -88,76 +92,99 @@ and the display itself.
 
 The buttons are included but are actually hidden for the design. They function as buttons should but have no visual element.  
 
-### Game-Item.jsx and Game.jsx
-
-These files contain the required info for the games.
-
-Game-item.jsx: 
+### Game-item.jsx: 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/ea9faece-b882-4a87-b9e9-8609f1a1e0cb)
 
-Game.jsx:
+### Game.jsx
+Game.jsx contains commented-out code. This actually contains the games title. This is an element that may want to be used later but for staging was left hidden and commented out as titles were used in-image, but there is still the functionality to finish this feature later.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/91c6e6a6-7b6e-4b9b-a9eb-d2dc6863c3c7)
 
 All of these images are from the production staging, meaning they are still being 'pruned' of code here and there.
 
-### App.css
+## App.css
 
 The choice for a separate style sheet over inline styling was a choice of familiarity. The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect.
 
+### @Import
 the only @import is for a google font, "AudioWide" which is the header font and age select.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/5c2183d6-14d8-4396-9265-4fa6cf40d6f5)
- 
+
+### body{} 
 body{} has a black background and a .gif image. the reason for the black background is when the Application was loaded on the large screen, the .gif did not reach the top and bottom 100%, and as a result a small white line was visible at the bottom. The black background remedies this. background-repeat: no repeat means that the image is laid over only once, and does not fill gas with repetitions of itself. "cover" means the image fills the div without warping. "overflow:hidden" turns off the scroll bars, as some elements may stretch on different sized screens, resulting in scroll bars that will move the application page up and down with joystick inputs. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/a2e8f320-1b53-4114-8341-c0272332a0ad)
- 
+
+### .shader{} 
 .shader{} is a low opacity layer placed over the body and under everything else to act as a dimmer for the .gif. Its "View Height" (vh) and "View Width" (vw) are set to 100% to cover the whole application, and the z-index placing it as close to the body as possible, under all other elements. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/8bab4467-4a31-409b-a3af-ee940cdafc78)
 
+### .OPA{}
 .OPA{} is the styling for the Otago Polytechnic Arcade banner. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/cf39669d-7416-44dd-8aa3-31a36debf457)
 
-
+### .agecheck{}
 .ageCheck{} governs the styling of the initial age check box. its styling keeps it in the centre of the application, and the border is made to look like glowing neon tubing. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/f471d739-2400-4723-809e-3114f7ed8091)
 
+### .ynButton{}
 .ynButton{} has minimal styling, just enough to keep it off the border. .loading{} hides a div that contains a place holder that may be used in future and was therefore not deleted.
  
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/de702d3c-93e7-468c-aa6b-e63ccaa177fa)
- 
+
+### h2{} 
 h2{} contains a "flicker" animation, which can be found in  a keyframe at the bottom of the style sheet. the font is sized in "rem", which can be read about [here](https://elementor.com/blog/what-is-rem-in-css/?utm_source=google&utm_medium=cpc&utm_campaign=13060922353&utm_term=&gad_source=1&gclid=EAIaIQobChMI-KWJ1eTDhgMVEGoPAh3xkR79EAAYASAAEgJt7_D_BwE) .
 It also uses the Audiowide font imported from google fonts earlier, which dictated the font weight and style.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/641ab7ee-29c7-4f40-b186-4a0c81f850c8)
 
+### @keyframe
 The key frame is at the bottom of the stylesheet. These are used like methods and are kept separate for readability. It cycles through opacities to create a flickering effect. This can be reused on buttons or other divs by adding "animation: flicker 3s infinite alternate;". 3s sets the speed of the loop animation. and it is set to continue infinitely. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/3427d409-6498-4979-9d25-4056b348b39c)
 
-
-The next few css tags govern tiny tweaks to sections. #gameinfo{} is the div on App.js that contains the age form, the game select carousel, and the hidden loading div. its given a padding of 1% all around just to keep everything off the screen edges.
+### #gameinfo{}
+#gameinfo{} is the div on App.js that contains the age form, the game select carousel, and the hidden loading div. its given a padding of 1% all around just to keep everything off the screen edges.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/69ab0879-cd36-434a-946c-3c54ec6213e2)
 
+### .gameSelector{}
 .gameSelector is the div on the Carousel.jsx that contains the previous, next, and launch buttons along with the gameTile element. It is positioned in the middle of the parent div, and the space-around setting evenly spaces everything around it, hence the name. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/662191a4-b265-42c5-8dc3-b658dfd8f9f9)
 
+### .prevButton{}, .nextButton{} and .lauchBar{}
 the 3 buttons in the div are hidden, as well as the element of game-item, which ended up being redundant in styling and use. its original intended use was to contain the game art, but that ended up being a double dip. the div was left in for structure.
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/dd92b814-5288-46f7-bb17-ee1c304fa8c9)
- 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/dd92b814-5288-46f7-bb17-ee1c304fa8c9) 
+
+### .game-item{}
+.game-item{} is the styling for the unused title bar. The commented out code provides a look into the syling methods of the designer, using contrasting colour to build and block before applying final styles. when the code is reinstated, the title container will appear above the games image.
+
+With the the code commented out:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/85523f19-f85b-4ca2-85d9-7a982cffd18d)
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/e5be43b8-8bd7-48b3-b11a-0b7dec7b0801)
+
+and with the code reinstated:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/769c11bc-6ce2-4fd4-a8e0-a36260f7630c)
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/025f96ff-13b8-4032-8f44-594ac474e2a1)
+
+### .gameTile{} and .gameTile img{}
 .gameTile{} is the img container, and is styled to stay in the centre and a locked size, which dictates the size of the image.
 .gameTile img{} sets the size of the image, but it is constrained within the .gameTile{} area.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/a554a243-3418-445d-a104-6daf10b2a183)
 
+### .gameImg{}
 Finally .gameImg{} styles the area the image sits in, and allows for a border to be placed and overlay the image, rather than sharing a container and having the harsh edge of the image override the border. This lets the "glow" of the neon effect bleed over the image.The border is the same styling as .ageCheck{}.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/ef56f674-134a-4e78-8647-0e84222c3401)
