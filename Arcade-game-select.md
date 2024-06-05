@@ -102,9 +102,10 @@ Game.jsx:
 
 All of these images are from the production staging, meaning they are still being 'pruned' of code here and there.
 
-### App.scss
+### App.css
 
-The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect.
+The choice for a separate style sheet over inline styling was a choice of familiarity. The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect.
+
 the only @import is for a google font, "AudioWide" which is the header font and age select.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/5c2183d6-14d8-4396-9265-4fa6cf40d6f5)
@@ -122,4 +123,52 @@ body{} has a black background and a .gif image. the reason for the black backgro
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/cf39669d-7416-44dd-8aa3-31a36debf457)
 
 
-.ageCheck 
+.ageCheck{} governs the styling of the initial age check box. its styling keeps it in the centre of the application, and the border is made to look like glowing neon tubing. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/f471d739-2400-4723-809e-3114f7ed8091)
+
+.ynButton{} has minimal styling, just enough to keep it off the border. .loading{} hides a div that contains a place holder that may be used in future and was therefore not deleted.
+ 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/de702d3c-93e7-468c-aa6b-e63ccaa177fa)
+ 
+h2{} contains a "flicker" animation, which can be found in  a keyframe at the bottom of the style sheet. the font is sized in "rem", which can be read about here: 
+https://elementor.com/blog/what-is-rem-in-css/?utm_source=google&utm_medium=cpc&utm_campaign=13060922353&utm_term=&gad_source=1&gclid=EAIaIQobChMI-KWJ1eTDhgMVEGoPAh3xkR79EAAYASAAEgJt7_D_BwE
+It also uses the Audiowide font imported from google fonts earlier, which dictated the font weight and style.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/641ab7ee-29c7-4f40-b186-4a0c81f850c8)
+
+The key frame is at the bottom of the stylesheet. These are used like methods and are kept separate for readability. It cycles through opacities to create a flickering effect. This can be reused on buttons or other divs by adding "animation: flicker 3s infinite alternate;". 3s sets the speed of the loop animation. and it is set to continue infinitely. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/3427d409-6498-4979-9d25-4056b348b39c)
+
+
+The next few css tags govern tiny tweaks to sections. #gameinfo{} is the div on App.js that contains the age form, the game select carousel, and the hidden loading div. its given a padding of 1% all around just to keep everything off the screen edges.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/69ab0879-cd36-434a-946c-3c54ec6213e2)
+
+.gameSelector is the div on the Carousel.jsx that contains the previous, next, and launch buttons along with the gameTile element. It is positioned in the middle of the parent div, and the space-around setting evenly spaces everything around it, hence the name. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/662191a4-b265-42c5-8dc3-b658dfd8f9f9)
+
+the 3 buttons in the div are hidden, as well as the element of game-item, which ended up being redundant in styling and use. its original intended use was to contain the game art, but that ended up being a double dip. the div was left in for structure.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/dd92b814-5288-46f7-bb17-ee1c304fa8c9)
+ 
+.gameTile{} is the img container, and is styled to stay in the centre and a locked size, which dictates the size of the image.
+.gameTile img{} sets the size of the image, but it is constrained within the .gameTile{} area.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/a554a243-3418-445d-a104-6daf10b2a183)
+
+Finally .gameImg{} styles the area the image sits in, and allows for a border to be placed and overlay the image, rather than sharing a container and having the harsh edge of the image override the border. This lets the "glow" of the neon effect bleed over the image.The border is the same styling as .ageCheck{}.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/ef56f674-134a-4e78-8647-0e84222c3401)
+
+## Current Look
+
+The client has requested that there are to be  directional chevrons indicating the user can scroll left or right. this is logged as a future feature.
+ 
+![dff4e5cf-e667-4649-9a7a-6594bb81cec7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/2c68668e-23a0-42e4-8e5e-9934f08c25eb)
+
+![f487f2aa-3b22-4e37-bc14-a8a6aa8e5a9e](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/009e621e-f533-4e5e-95b5-f5c75edf0667)
+
+
