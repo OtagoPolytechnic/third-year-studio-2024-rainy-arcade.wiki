@@ -1,0 +1,102 @@
+### Introduction
+
+This document provides a step-by-step guide to understanding, setting up, and using the RFID-based lock/unlock system integrated with an Arduino. The system uses RFID cards to lock and unlock a screen by simulating keyboard inputs.
+
+
+### Wiring Diagram
+
+Connect the MFRC522 RFID Reader to the Arduino as follows:
+
+SDA (SS) -> Pin 10
+SCK -> Pin 13
+MOSI -> Pin 11
+MISO -> Pin 12
+IRQ -> Not connected
+GND -> GND
+RST -> Pin 5
+3.3V -> 3.3V
+
+### Setup Instructions
+1. Install Arduino IDE:
+Download and install the Arduino IDE from Arduino's official website.
+
+2. Install MFRC522 Library:
+In the Arduino IDE, go to Sketch -> Include Library -> Manage Libraries.... Search for "MFRC522" and install the library.
+
+3. Upload the Code:
+Copy the provided code into the Arduino IDE. Connect your Arduino to your computer using a USB cable and upload the code.
+
+
+### How It Works
+1. Setup:
+
+* The setup function initializes the serial communication, keyboard, SPI, and the MFRC522 RFID reader.
+* It also ensures the system starts in a locked state.
+
+2. Reading RFID Cards:
+
+* The loop function continuously checks for new RFID cards.
+* When a card is detected, it reads the card's UID and stores it in the readid variable.
+
+3. Validating Cards:
+
+* The isCardValid function checks if the scanned card's UID matches any of the authorized UIDs stored in the cards array.
+
+4. Locking and Unlocking the Screen:
+
+* If the card is valid and the screen is currently unlocked, the lockScreen function is called to lock the screen.
+* If the card is valid and the screen is currently locked, the unlockScreen function is called to unlock the screen by simulating keyboard inputs to enter the Windows password.
+
+5. Changing the Windows Password:
+
+* To change the Windows password, locate the unlockScreen function in the code.
+* Replace "Cabinet24" with the new Windows password in the line Keyboard.print("Cabinet24");.
+
+6. Reading and Adding Card UIDs:
+
+* To read the UID of a new RFID card, open the Arduino IDE's Serial Monitor (set the baud rate to 9600).
+* Scan the new card with the RFID reader.
+* The Serial Monitor will display the card's UID.
+* Copy this UID and add it to the cards array in the code. For example: 
+```
+const String cards[] = {
+  "3A3D9D9E",
+  "3AF3BE9E",
+  "E222CF1D",
+  "NEW_CARD_UID"  // Add the new UID here
+};
+```
+
+7. Storing Multiple Cards:
+
+* To store multiple cards, simply add the UIDs of the authorized cards to the cards array as shown above.
+* Ensure each UID is unique and properly formatted.
+
+### Troubleshooting
+
+1. Ensure the RFID reader is correctly connected to the Arduino.
+2. Verify the UIDs of the authorized cards and update the cards array in the code.
+3. Check the serial monitor for any error messages or card UID outputs.
+
+
+### Disabling the Lock Screen
+In order to make the password work seamlessly, the lock screen needs to be disabled using the registry. Follow these steps:
+
+1. Press Win + R, type regedit, and press Enter to open the Registry Editor.
+2. Navigate to the following path:
+
+``` HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization ```
+
+3. If the Personalization key does not exist, create it by right-clicking on Windows, selecting New -> Key, and naming it Personalization.
+4. Within the Personalization key, create a new DWORD (32-bit) Value named NoLockScreen.
+5. Double-click on NoLockScreen and set its value to 1.
+6. Close the Registry Editor and restart your computer.
+
+* For detailed instructions, refer to this: https://petri.com/disable-windows-10-lock-screen/
+
+
+
+
+
+
+
