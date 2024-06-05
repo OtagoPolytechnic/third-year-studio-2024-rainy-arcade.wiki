@@ -109,8 +109,17 @@ the only @import is for a google font, "AudioWide" which is the header font and 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/5c2183d6-14d8-4396-9265-4fa6cf40d6f5)
  
-body{} has a black background and a .gif image. the reason for the black background is when the Application was loaded on the large screen, the .gif did not reach the top and bottom 100%, and as a result a small white line was visible at the bottom. The black bg remedies this. background-repeat: no repeat means that when the image reac
+body{} has a black background and a .gif image. the reason for the black background is when the Application was loaded on the large screen, the .gif did not reach the top and bottom 100%, and as a result a small white line was visible at the bottom. The black background remedies this. background-repeat: no repeat means that the image is laid over only once, and does not fill gas with repetitions of itself. "cover" means the image fills the div without warping. "overflow:hidden" turns off the scroll bars, as some elements may stretch on different sized screens, resulting in scroll bars that will move the application page up and down with joystick inputs. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/a2e8f320-1b53-4114-8341-c0272332a0ad)
  
-.shader{} is a low opacity layer placed over the body and under everything else to act as a dimmer for the .gif. Its "View Height" (vh) and "View Width" (vw) are set to 100% to cover the whole application.
+.shader{} is a low opacity layer placed over the body and under everything else to act as a dimmer for the .gif. Its "View Height" (vh) and "View Width" (vw) are set to 100% to cover the whole application, and the z-index placing it as close to the body as possible, under all other elements. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/8bab4467-4a31-409b-a3af-ee940cdafc78)
+
+.OPA{} is the styling for the Otago Polytechnic Arcade banner. 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/cf39669d-7416-44dd-8aa3-31a36debf457)
+
+
+.ageCheck 
