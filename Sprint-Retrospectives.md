@@ -44,7 +44,10 @@
  
 **Improvements** - Focus should be on tidying up and organising our project so far. 
 
-**Feedbacks** - Wiki pages needs more explanation and needs to be organized. 
+**Feedbacks** - 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/c6e6af52-a8b1-4734-9513-705e8e5cd8b7)
+
 
 
 
