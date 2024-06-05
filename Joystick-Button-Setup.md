@@ -36,6 +36,7 @@ AntiMicroX is a very cool, open source piece of software to use but it is extrem
 A lot of the screws come loose so they will need a more permanent fixture. This includes the buttons plastic ones and the nuts under the joysticks. 
 
 The buttons have an issue with the magnets getting stuck down and "jamming" repeatedly pressing it can fix this issue but it may be necessary to de-magnetise the lower connection with some heat, possibly a soldering iron. Remembering to be careful to not damage the components or melt the plastic. 
+Relevant issue: https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/110
 
 ## Future ideas
 
