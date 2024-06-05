@@ -127,11 +127,6 @@ In order to make the password work seamlessly, the lock screen needs to be disab
 * For detailed instructions, refer to this: https://petri.com/disable-windows-10-lock-screen/
 
 
-### If the registry key exists
-
-Step 1. Find Registry Editor 
-
-Step 2. 
 
 
 
