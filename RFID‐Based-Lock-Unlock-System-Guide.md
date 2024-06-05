@@ -5,7 +5,7 @@ This document provides a step-by-step guide to understanding, setting up, and us
 
 ### Wiring Diagram
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/01b562b8-1153-4d90-a0c8-3f12caba66f4)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
 
 
 ### Setup Instructions
