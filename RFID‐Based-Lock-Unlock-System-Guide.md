@@ -23,7 +23,6 @@ Copy the provided code into the Arduino IDE. Connect your Arduino to your comput
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/b7463488-6c7d-4de2-b12f-99f0c9bfab07)
 
 
-
 ### How It Works
 1. Setup:
 
@@ -130,6 +129,7 @@ In order to make the password work seamlessly, the lock screen needs to be disab
 6. Close the Registry Editor and restart your computer.
 
 * For detailed instructions, refer to this: https://petri.com/disable-windows-10-lock-screen/
+
 
 
 
