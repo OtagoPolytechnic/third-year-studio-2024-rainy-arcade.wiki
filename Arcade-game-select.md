@@ -1,5 +1,16 @@
 # Build, Style and CSS of the Arcades home menu look and functions
 
+## Use
+To use the arcade, "react-arcade" must be run with "npm run start" in junction with "arcadebackend" (found in the root menu) which is run with "npm run dev". Upon boot, the front end will be windowed. This can be fullscreened with F11, or since the front end is a Progressive Web application, it can be popped out of the window into its own shorcut by clicking the small square with the arrow coming out it in the address bar.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/585b2e9f-2ae3-4eda-bb0c-d3359c3936af)
+
+The user will select a maximum age rating and the menu will be populated. the objects can be scrolled left or right with both the arrow keys (joystick 2) and the "A" and "D" keys (joystick 1). Enter and its associated arcade button begin the game.
+
+Currently, the 2 games require different exit methods. Snow Slam requires exiting from the in-game menu, and ScaredKrow uses the kill command "ESC" and "X" and their corresponding arcade buttons.
+
+There is no way to return to the age select or refresh from the arcade controls at this time. To refresh the screen and return to the age select, it must be done with F5 or the refresh button in the browser. 
+
 ## Design Approach
 
 The brief was to make a menu as the first point of contact for the user. This menu should clearly telegraph the current highlighted game, how to navigate the game, and how to play the game.
@@ -43,7 +54,16 @@ The carousel was ditched and rebuilt from the ground up, backend first. It has n
 
 ## Code and Features
 
-The code is split into several pages. the file is in the source labelled "react-arcade". this is run as a front end with npm run start. It reads the games 
+The code is split into several pages. the file is in the source labelled "react-arcade". this is run as a front end with npm run start. It reads the games from the "move" folder in the root.
 
-### 
+### ageform.jsx
+
+ageform is the first object to appear. it allows the user to select a maximum age rating from the standard ESRB ratings, and populates the menu select with the appropriate game titles. It then closes when an option is made.
+
+### button.jsx
+
+button contains the method to launch the games.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/cbf5c05d-4c54-490d-a397-626222030ba9)
+
 
