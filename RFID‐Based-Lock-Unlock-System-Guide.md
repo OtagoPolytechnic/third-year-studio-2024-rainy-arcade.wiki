@@ -18,6 +18,11 @@ In the Arduino IDE, go to Sketch -> Include Library -> Manage Libraries.... Sear
 3. Upload the Code:
 Copy the provided code into the Arduino IDE. Connect your Arduino to your computer using a USB cable and upload the code.
 
+4. Select the Board and make sure select the right port under tools in Arduino IDE 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/b7463488-6c7d-4de2-b12f-99f0c9bfab07)
+
+
 
 ### How It Works
 1. Setup:
