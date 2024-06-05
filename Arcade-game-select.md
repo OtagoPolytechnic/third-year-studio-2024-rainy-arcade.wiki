@@ -131,8 +131,7 @@ body{} has a black background and a .gif image. the reason for the black backgro
  
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/de702d3c-93e7-468c-aa6b-e63ccaa177fa)
  
-h2{} contains a "flicker" animation, which can be found in  a keyframe at the bottom of the style sheet. the font is sized in "rem", which can be read about here: 
-https://elementor.com/blog/what-is-rem-in-css/?utm_source=google&utm_medium=cpc&utm_campaign=13060922353&utm_term=&gad_source=1&gclid=EAIaIQobChMI-KWJ1eTDhgMVEGoPAh3xkR79EAAYASAAEgJt7_D_BwE
+h2{} contains a "flicker" animation, which can be found in  a keyframe at the bottom of the style sheet. the font is sized in "rem", which can be read about [here](https://elementor.com/blog/what-is-rem-in-css/?utm_source=google&utm_medium=cpc&utm_campaign=13060922353&utm_term=&gad_source=1&gclid=EAIaIQobChMI-KWJ1eTDhgMVEGoPAh3xkR79EAAYASAAEgJt7_D_BwE) .
 It also uses the Audiowide font imported from google fonts earlier, which dictated the font weight and style.
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/641ab7ee-29c7-4f40-b186-4a0c81f850c8)
@@ -165,7 +164,7 @@ Finally .gameImg{} styles the area the image sits in, and allows for a border to
 
 ## Current Look
 
-The client has requested that there are to be  directional chevrons indicating the user can scroll left or right. this is logged as a future feature #120.
+The client has requested that there are to be  directional chevrons indicating the user can scroll left or right. this is logged as a future feature [#120](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/120).
  
 ![dff4e5cf-e667-4649-9a7a-6594bb81cec7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/2c68668e-23a0-42e4-8e5e-9934f08c25eb)
 
