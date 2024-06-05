@@ -1,4 +1,4 @@
-# Build, Style and CSS of the Arcades home menu look and functions
+# Build, Style and CSS of the Arcades home menu design and functions
 
 The Arcade system was built in Windows with Visual Studio Code and React as a Progressive Web application. This allows it to be saved as a shortcut and run full screen instead of in browser. It has not been tested on other Operating Systems.
 
