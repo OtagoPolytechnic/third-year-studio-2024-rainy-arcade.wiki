@@ -12,15 +12,23 @@ To map the joystick and buttons to keyboard buttons or a mouse, download [Antimi
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/0ed4b623-7d7e-4765-b5c8-9ad7d631759d)
 
-## Relevant issues
+## Relevant issues and pull requests
 
 These issues talked about how we decided on the configuration:\
-https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/68\
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/68
+
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/62
 
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/61
+
+These were finding ways to load profiles into AntiMicroX:\
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/67
 
-https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/61
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/111
+
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/pull/85
+
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/pull/71
 
 # Configuration
 ![329136500-e699fc09-145b-4917-9e02-79a09d38ae60](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/37f53c66-5587-4679-a195-bd02ee8f90b0)
