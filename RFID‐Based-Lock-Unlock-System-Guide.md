@@ -73,17 +73,57 @@ const String cards[] = {
 * Ensure each UID is unique and properly formatted.
 
 ### Troubleshooting
+#### Possible Issues and Solutions
 
-1. Ensure the RFID reader is correctly connected to the Arduino.
-2. Verify the UIDs of the authorized cards and update the cards array in the code.
-3. Check the serial monitor for any error messages or card UID outputs.
+1. RFID Reader Not Detected:
+
+* Issue: The RFID reader is not detected or does not read any cards.
+
+* Solution:
+1. Check all connections between the RFID reader and the Arduino.
+2. Ensure the RFID reader is powered (use the 3.3V pin, not the 5V pin).
+3. Verify the wiring according to the wiring diagram provided.
+
+2. Incorrect UID Read:
+
+* Issue: The RFID reader is not detected or does not read any cards.
+
+* Solution:
+1. Check all connections between the RFID reader and the Arduino.
+2.Ensure the RFID reader is powered (use the 3.3V pin, not the 5V pin).
+3. Verify the wiring according to the wiring diagram provided.
+
+3. Screen Not Locking/Unlocking:
+
+* Issue: The screen does not lock or unlock when a card is presented.
+
+* Solution:
+1. Verify the card UID is correctly added to the cards array.
+2. Check the Serial Monitor for any error messages.
+3. Ensure the keyboard inputs are correctly simulated by the Arduino.
+
+4. Serial Monitor Not Showing Data:
+
+* Issue: No data is displayed on the Serial Monitor.
+
+* Solution:
+1. Ensure the baud rate is set to 9600 in the Serial Monitor.
+2. Check the Arduino code for any missing Serial.begin(9600); in the setup function.
+
+5. Issues with Keyboard Library:
+
+* Issue: The Arduino may not be recognized as a keyboard.
+
+* Solution:
+1. Ensure you are using an Arduino that supports the Keyboard library (e.g., Arduino Pro Micro).
+2. Verify the Keyboard library is correctly included in the code.
 
 
 ### Disabling the Lock Screen
 In order to make the password work seamlessly, the lock screen needs to be disabled using the registry. Follow these steps:
 
 1. Press Win + R, type regedit, and press Enter to open the Registry Editor.
-2. Navigate to the following path:
+2. Needed to create the path if does not exist: 
 
 ``` HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization ```
 
