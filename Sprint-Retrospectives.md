@@ -38,10 +38,10 @@
 #### General Ideas-
 
 # Sprint 6 Retrospective
-#### Teamwork - AT the end of week 12, everyone get their features working and no more issues are to be created. 
-#### Processes - Clear all the issues that are completed. 
-#### Improvements - Focus should be on tidying up and organising our project so far. 
-#### Feedbacks - Wiki pages needs more explanation and needs to be organized. 
+**Teamwork** - AT the end of week 12, everyone get their features working and no more issues are to be created. 
+**Processes** - Clear all the issues that are completed. 
+**Improvements** - Focus should be on tidying up and organising our project so far. 
+**Feedbacks** - Wiki pages needs more explanation and needs to be organized. 
 
 
 
