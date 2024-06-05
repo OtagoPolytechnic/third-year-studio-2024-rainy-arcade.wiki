@@ -92,4 +92,25 @@ The buttons are included but are actually hidden for the design. They function a
 
 These files contain the required info for the games.
 
+Game-item.jsx: 
+
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/ea9faece-b882-4a87-b9e9-8609f1a1e0cb)
+
+Game.jsx:
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/91c6e6a6-7b6e-4b9b-a9eb-d2dc6863c3c7)
+
+All of these images are from the production staging, meaning they are still being 'pruned' of code here and there.
+
+### App.scss
+
+The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect.
+the only @import is for a google font, "AudioWide" which is the header font and age select.
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/5c2183d6-14d8-4396-9265-4fa6cf40d6f5)
+ 
+body{} has a black background and a .gif image. the reason for the black background is when the Application was loaded on the large screen, the .gif did not reach the top and bottom 100%, and as a result a small white line was visible at the bottom. The black bg remedies this. background-repeat: no repeat means that when the image reac
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/a2e8f320-1b53-4114-8341-c0272332a0ad)
+ 
+.shader{} is a low opacity layer placed over the body and under everything else to act as a dimmer for the .gif. Its "View Height" (vh) and "View Width" (vw) are set to 100% to cover the whole application.
