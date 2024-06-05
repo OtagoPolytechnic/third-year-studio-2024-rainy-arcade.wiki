@@ -159,9 +159,10 @@ The key frame is at the bottom of the stylesheet. These are used like methods an
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/662191a4-b265-42c5-8dc3-b658dfd8f9f9)
 
 ### .prevButton{}, .nextButton{} and .lauchBar{}
-the 3 buttons in the div are hidden, as well as the element of game-item, which ended up being redundant in styling and use. its original intended use was to contain the game art, but that ended up being a double dip. the div was left in for structure.
+the 3 buttons in the div are hidden, but remain functional. They are kept as three separate entities to allow them to be styled individually in the future. 
+ 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/b81d87eb-6d3f-404a-858e-55a6cc5fd46b)
 
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/dd92b814-5288-46f7-bb17-ee1c304fa8c9) 
 
 ### .game-item{}
 .game-item{} is the styling for the unused title bar. The commented out code provides a look into the syling methods of the designer, using contrasting colour to build and block before applying final styles. when the code is reinstated, the title container will appear above the games image.
