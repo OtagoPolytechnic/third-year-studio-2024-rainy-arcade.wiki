@@ -50,9 +50,6 @@ _Note: Elise wanted a poster for Arcade project, needs to be a team discussion o
 
 # Sprint 6 Retrospective
 #### Teamwork - 
-#### Processes - 
-#### Improvements - 
-#### Anything else to mention about Teamwork that is not covered-
-#### General Ideas-
+
 
  
