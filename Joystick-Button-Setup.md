@@ -14,8 +14,8 @@ To map the joystick and buttons to keyboard buttons or a mouse, download [Antimi
 
 ## Relevant issues
 
-https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/68
-
+These issues talked about how we decided on the configuration:\
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/68\
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/62
 
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/issues/67
