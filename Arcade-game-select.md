@@ -165,7 +165,7 @@ Finally .gameImg{} styles the area the image sits in, and allows for a border to
 
 ## Current Look
 
-The client has requested that there are to be  directional chevrons indicating the user can scroll left or right. this is logged as a future feature.
+The client has requested that there are to be  directional chevrons indicating the user can scroll left or right. this is logged as a future feature #120.
  
 ![dff4e5cf-e667-4649-9a7a-6594bb81cec7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/2c68668e-23a0-42e4-8e5e-9934f08c25eb)
 
