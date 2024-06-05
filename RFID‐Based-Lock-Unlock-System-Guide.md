@@ -67,7 +67,7 @@ const String cards[] = {
 ### Troubleshooting
 #### Possible Issues and Solutions
 
-1. RFID Reader Not Detected:
+#### RFID Reader Not Detected:
 
 * Issue: The RFID reader is not detected or does not read any cards.
 
@@ -76,7 +76,7 @@ const String cards[] = {
 2. Ensure the RFID reader is powered (use the 3.3V pin, not the 5V pin).
 3. Verify the wiring according to the wiring diagram provided.
 
-2. Incorrect UID Read:
+#### Incorrect UID Read:
 
 * Issue: The RFID reader is not detected or does not read any cards.
 
@@ -85,7 +85,7 @@ const String cards[] = {
 2.Ensure the RFID reader is powered (use the 3.3V pin, not the 5V pin).
 3. Verify the wiring according to the wiring diagram provided.
 
-3. Screen Not Locking/Unlocking:
+#### Screen Not Locking/Unlocking:
 
 * Issue: The screen does not lock or unlock when a card is presented.
 
@@ -94,7 +94,7 @@ const String cards[] = {
 2. Check the Serial Monitor for any error messages.
 3. Ensure the keyboard inputs are correctly simulated by the Arduino.
 
-4. Serial Monitor Not Showing Data:
+#### Serial Monitor Not Showing Data:
 
 * Issue: No data is displayed on the Serial Monitor.
 
@@ -102,7 +102,7 @@ const String cards[] = {
 1. Ensure the baud rate is set to 9600 in the Serial Monitor.
 2. Check the Arduino code for any missing Serial.begin(9600); in the setup function.
 
-5. Issues with Keyboard Library:
+#### Issues with Keyboard Library:
 
 * Issue: The Arduino may not be recognized as a keyboard.
 
