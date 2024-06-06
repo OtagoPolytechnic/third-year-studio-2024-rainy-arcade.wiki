@@ -2,7 +2,7 @@
 
 ## Goal
 
-To tray and get an Arduino to receive serial data and output it to a matrix of WS2812 LED's.
+To try and get an Arduino to receive serial data and output it to a matrix of WS2812 LED's.
 
 ## Coding
 
