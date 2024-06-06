@@ -215,7 +215,7 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 
 ### Current Feature and How It Works
 
-### Setup Instructions
+#### Setup Instructions
 1. Install Arduino IDE:
 Download and install the Arduino IDE from Arduino's official website.
 
@@ -228,31 +228,31 @@ Copy the provided code into the Arduino IDE. Connect your Arduino to your comput
 4. Select the Board and make sure select the right port under tools in Arduino IDE 
 
 
-1. Setup:
+#### Working:
 
 * The setup function initializes the serial communication, keyboard, SPI, and the MFRC522 RFID reader.
 * It also ensures the system starts in a locked state.
 
-2. Reading RFID Cards:
+#### Reading RFID Cards:
 
 * The loop function continuously checks for new RFID cards.
 * When a card is detected, it reads the card's UID and stores it in the readid variable.
 
-3. Validating Cards:
+#### Validating Cards:
 
 * The isCardValid function checks if the scanned card's UID matches any of the authorized UIDs stored in the cards array.
 
-4. Locking and Unlocking the Screen:
+#### Locking and Unlocking the Screen:
 
 * If the card is valid and the screen is currently unlocked, the lockScreen function is called to lock the screen.
 * If the card is valid and the screen is currently locked, the unlockScreen function is called to unlock the screen by simulating keyboard inputs to enter the Windows password.
 
-5. Changing the Windows Password:
+#### Changing the Windows Password:
 
 * To change the Windows password, locate the unlockScreen function in the code.
 * Replace "Cabinet24" with the new Windows password in the line Keyboard.print("Cabinet24");.
 
-6. Reading and Adding Card UIDs:
+#### Reading and Adding Card UIDs:
 
 * To read the UID of a new RFID card, open the Arduino IDE's Serial Monitor (set the baud rate to 9600).
 * Scan the new card with the RFID reader.
@@ -267,7 +267,7 @@ const String cards[] = {
 };
 ```
 
-7. Storing Multiple Cards:
+#### Storing Multiple Cards:
 
 * To store multiple cards, simply add the UIDs of the authorized cards to the cards array as shown above.
 * Ensure each UID is unique and properly formatted.
