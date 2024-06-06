@@ -1,6 +1,6 @@
 # Hardware used
 
-Buttons: Six aside with two start/escape buttons (8 each) [Red](https://www.jaycar.co.nz/red-arcade-button-switch-with-led-illumination/p/SP0662) and [Green](https://www.jaycar.co.nz/green-arcade-button-switch-with-led-illumination/p/SP0665)
+Buttons: Six on each side with two start/escape buttons (8 each) [Red](https://www.jaycar.co.nz/red-arcade-button-switch-with-led-illumination/p/SP0662) and [Green](https://www.jaycar.co.nz/green-arcade-button-switch-with-led-illumination/p/SP0665)
 
 USB interfaces: [USB Interface](https://www.jaycar.co.nz/usb-interface-for-joystick-and-buttons/p/XC9046)
 
