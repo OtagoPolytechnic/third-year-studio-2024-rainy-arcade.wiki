@@ -11,7 +11,7 @@ The colour string must proceed first otherwise the text displayed will be the co
 
 ## Assembly
 
-There is a 3 pin plug that plugs into the matrix at the top of the cabinet. It can only plug into one end of the matrix. The USB cable must be plugged into the PC in order to get serial data from the application in order for the matrix to display text.
+There is a black rectangle 3 pin plug that plugs into the matrix at the top of the cabinet. It can only plug into one end of the matrix. The USB cable must be plugged into the PC in order to get serial data from the application in order for the matrix to display text. The power cable must also be plugged in as that powers the matrix LED's.
 
 ## Progress
 
