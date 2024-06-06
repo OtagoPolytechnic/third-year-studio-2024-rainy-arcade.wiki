@@ -1,8 +1,18 @@
-# The Api has to requests: 
+# Arcade Backend Setup
+1. Run `npm i`
+2. Create .env file in arcadebackend's root directory 
+```
+3.
+PORT=YourPortNumber #e.g 3001
+REPO_DIRECTORY="DirectoryOftheRepository" #e.g "C:/third-year-studio-2024-rainy-arcade"
+```
+
+
+## The Api has to requests: 
 - The first request is to get all games paths from a folder.
 ```
 .
-└── react-arcade/assets/test/
+└── move/{esrbRating}/
     ├── game1/
     │   ├── game1.exe
     │   ├── picture.png
@@ -22,7 +32,7 @@ The response will be  a json object that will look like such
 ```json
 
 {
-   "path: "./react-arcade/assets/test",
+   "path: "./move/",
    "games": {
      "game": "Game1", //This will be named based off the folder
      "folderContents": [
