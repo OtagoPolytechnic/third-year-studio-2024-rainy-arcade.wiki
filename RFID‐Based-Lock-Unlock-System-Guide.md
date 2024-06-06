@@ -32,6 +32,9 @@ This document provides a step-by-step guide to understanding, setting up, and us
 * Device Firmware Upgrade (DFU) Mode: Encountering issues with DFU mode highlighted the complexities of modifying firmware. DFU mode is essential for reprogramming devices like the Arduino to perform tasks beyond their standard capabilities, such as emulating a keyboard.
 * Driver and Library Issues: Technical hurdles such as missing drivers (AtLibUsbDfu.dll not found) and configuring the correct environment for Arduino sketches underscored the intricacies of device programming.
 
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/9ffc3ec2-472b-42aa-8974-61e75fac8ef3)
+
+
 4. Integration and Security Implications:
 
 * Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
