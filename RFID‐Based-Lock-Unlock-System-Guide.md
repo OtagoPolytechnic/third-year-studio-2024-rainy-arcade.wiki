@@ -22,6 +22,210 @@ Copy the provided code into the Arduino IDE. Connect your Arduino to your comput
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/b7463488-6c7d-4de2-b12f-99f0c9bfab07)
 
+### Theoretical Foundations and Technical Challenges
+1. RFID Technology Overview:
+
+* Principle: RFID (Radio-Frequency Identification) uses electromagnetic fields to automatically identify and track tags attached to objects. The tags contain electronically stored information which can be read from up to several meters away.
+* Application in Access Control: In the context of PC security, RFID tags serve as authentication devices to grant or deny access, similar to traditional security badges but with the potential for more sophisticated digital integration.
+
+2. Hardware Challenges:
+
+* Arduino Uno Limitations: Initially, Arduino Uno was chosen for its accessibility and popularity. However, Uno's lack of USB-HID (Human Interface Device) support posed a significant challenge. USB-HID support is crucial for emulating keyboard inputs directly to a PC, which is a straightforward method to lock or unlock a machine.
+* Switch to Arduino Pro Micro: The Arduino Pro Micro was selected for its native USB capabilities, allowing it to emulate a keyboard without additional hardware. This board supports the Keyboard.h library, enabling it to send keystrokes directly to the PC, crucial for inputting the lock/unlock commands.
+
+3. Software Implementation Challenges:
+
+* Device Firmware Upgrade (DFU) Mode: Encountering issues with DFU mode highlighted the complexities of modifying firmware. DFU mode is essential for reprogramming devices like the Arduino to perform tasks beyond their standard capabilities, such as emulating a keyboard.
+* Driver and Library Issues: Technical hurdles such as missing drivers (AtLibUsbDfu.dll not found) and configuring the correct environment for Arduino sketches underscored the intricacies of device programming.
+
+4. Integration and Security Implications:
+
+* Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
+* Security Risks of Simulated Keystrokes: Using RFID to input a password via simulated keystrokes presents potential security risks, including vulnerability to intercepting the password. This necessitated a careful approach to ensure that the system remained secure against potential cyber threats.
+
+### Decision-Making Process
+1. Research and Community Engagement: Extensive research into existing technologies, combined with insights from community forums and existing documentation, guided the transition from Arduino Uno to Pro Micro. This shift was crucial for achieving the project goals within the technical limitations encountered.
+2. Iterative Testing and Feedback: The project evolved through continuous testing and feedback, adjusting the approach as new information and challenges emerged. This iterative process was vital in refining the integration of RFID technology with PC security mechanisms.
+
+### Code at this stage 
+
+```
+#include <SPI.h>
+#include <MFRC522.h>
+
+#define SS_PIN 10
+#define RST_PIN 9
+#define GREEN_LED_PIN 4  
+#define RED_LED_PIN 5    
+#define BUZZER_PIN 6     
+
+MFRC522 mfrc522(SS_PIN, RST_PIN);
+String rfidCard;
+
+// Array of correct RFID card serial numbers
+String correctCardSerials[] = {"99 232 44 247", "147 83 28 31"}; 
+int numberOfCorrectCards = sizeof(correctCardSerials) / sizeof(correctCardSerials[0]);
+
+enum State { LOCKED, UNLOCKED, DENIED };
+State currentState = LOCKED;
+
+unsigned long lastSwipeTime = 0;
+const unsigned long timeoutDuration = 10000; // 10 seconds timeout
+
+void setup() {
+  Serial.begin(9600);
+  Serial.println("Starting the RFID Reader...");
+  SPI.begin();
+  rfid.init();
+
+  pinMode(GREEN_LED_PIN, OUTPUT);
+  pinMode(RED_LED_PIN, OUTPUT);
+  pinMode(BUZZER_PIN, OUTPUT); // Initialize the buzzer pin as an output
+
+  // Initial state setup
+  updateState(LOCKED);
+}
+
+bool isCardAuthorized(String cardSerial) {
+  for (int i = 0; i < numberOfCorrectCards; i++) {
+    if (cardSerial == correctCardSerials[i]) {
+      return true;
+    }
+  }
+  return false;
+}
+
+void updateState(State newState) {
+  currentState = newState;
+  switch (currentState) {
+    case LOCKED:
+      digitalWrite(GREEN_LED_PIN, LOW);
+      digitalWrite(RED_LED_PIN, HIGH);
+      Serial.println("System is locked.");
+      break;
+    case UNLOCKED:
+      digitalWrite(GREEN_LED_PIN, HIGH);
+      digitalWrite(RED_LED_PIN, LOW);
+      grantedBeep(); // Sound the buzzer for an authorized card
+      Serial.println("Access granted."); // Print "Access granted" to the serial monitor
+      break;
+    case DENIED:
+      digitalWrite(GREEN_LED_PIN, LOW);
+      deniedBeep(); // Sound the buzzer for a denied card
+      Serial.println("Access denied."); // Print "Access denied" to the serial monitor
+      // Flash the red LED for DENIED state
+      for (int i = 0; i < 5; i++) {
+        digitalWrite(RED_LED_PIN, HIGH);
+        delay(200);
+        digitalWrite(RED_LED_PIN, LOW);
+        delay(200);
+      }
+      updateState(LOCKED); // After flashing, go back to LOCKED state
+      break;
+  }
+}
+
+void loop() {
+  unsigned long currentTime = millis();
+
+  if (rfid.isCard()) {
+    if (rfid.readCardSerial()) {
+      rfidCard = String(rfid.serNum[0]) + " " + String(rfid.serNum[1]) + " " + String(rfid.serNum[2]) + " " + String(rfid.serNum[3]);
+      Serial.println(rfidCard);
+
+      if (isCardAuthorized(rfidCard)) {
+        updateState(UNLOCKED);
+        lastSwipeTime = currentTime;
+      } else {
+        updateState(DENIED);
+      }
+    }
+    rfid.halt();
+  } else {
+    // Check for timeout to revert to LOCKED state
+    if (currentState == UNLOCKED && currentTime - lastSwipeTime >= timeoutDuration) {
+      updateState(LOCKED);
+    }
+  }
+}
+
+void grantedBeep() {
+  // A quick double beep for 50 milliseconds each
+  tone(BUZZER_PIN, 2000); // Set frequency to 2000 Hz
+  delay(50);
+  noTone(BUZZER_PIN);
+  delay(50);
+  tone(BUZZER_PIN, 2000);
+  delay(50);
+  noTone(BUZZER_PIN);
+}
+
+void deniedBeep() {
+  // Beep for 200 milliseconds
+  tone(BUZZER_PIN, 1000); // Set frequency to 1000 Hz
+  delay(200);
+  noTone(BUZZER_PIN); // Stop the tone
+}
+```
+
+#### Description and Explanation of this code
+
+1. RFID Scanning: Detects RFID tags and reads their serial numbers.
+2. Access Control: Checks if the RFID tag is authorized and updates the system's state accordingly.
+3. Feedback Mechanisms: Uses LEDs and a buzzer to provide visual and auditory feedback based on the access control result.
+4. State Management: Manages the state of the system (locked, unlocked, denied) and reverts to a locked state after a timeout.
+
+_This script effectively leverages the capabilities of the Arduino and MFRC522 RFID module to manage access control. This implementation showcases the practical application of RFID technology in security systems and the potential complexities involved in integrating hardware with specific software functions like direct system control_.
+
+### References used at this stage:
+
+https://www.youtube.com/watch?v=reVaTPJBcaQ&list=WL&index=38
+
+https://www.youtube.com/watch?v=Vd0F0XHzchY&t=107s
+
+https://www.youtube.com/watch?v=FOpnDeJXLEA
+
+
+### Additional Experiments with Arduino Leonardo Mini and Hardware Challenges
+
+#### Experimentation with Arduino Leonardo Mini
+
+As part of the ongoing exploration to enhance the RFID-based access control system, an attempt was made to integrate an Arduino Leonardo Mini. This variant was chosen for its USB capabilities, similar to the Arduino Leonardo but in a more compact form factor, which theoretically supports keyboard emulation out of the box.
+
+#### Hardware Setup
+* Components Used: Arduino Leonardo Mini, 10k ohm resistors, a buzzer, and LEDs.
+* Configuration: The buzzer was connected with appropriate resistors to manage the current and voltage levels, ensuring it operated within safe parameters.
+
+![Image (1)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/717a1c7a-a2ff-4c1b-950f-a058b73f5640)
+
+![Image (1)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/667d1f82-17bf-4f63-8a51-ed812a017e1d)
+
+### Observations and Challenges
+1. Buzzer Functionality: The buzzer was successfully activated, indicating that the Arduino Leonardo Mini was capable of providing adequate power and handling basic output operations.
+2. RFID Integration Issues: Despite the successful operation of the buzzer, the RFID functionality did not perform as expected. The RFID module did not activate or read the RFID tags when integrated with the Arduino Leonardo Mini.
+3. LED Failures: Similar to the RFID, attempts to integrate LEDs into the system also failed, with the LEDs not lighting up as intended during the experiments.
+
+### Analysis of Potential Issues and Troubleshooting Steps
+1. Power Supply Issues:
+
+* Insufficient Current: The Arduino Leonardo Mini, while compact, might struggle to provide sufficient current to power both the RFID module and other components simultaneously, especially if the power demands exceed the board’s output capacity.
+* Voltage Regulation: Incorrect voltage application through resistors or direct connections might lead to insufficient voltage reaching the RFID module and LEDs.
+
+2. Circuit Design:
+
+* Wiring Errors: Incorrect or loose wiring connections could be a significant factor, especially in complex setups involving multiple components like LEDs, buzzers, and RFID modules.
+* Resistor Values: Using inappropriate resistor values might lead to either excessive or inadequate current flow to the components, potentially causing non-operational behavior.
+
+3. Component Compatibility:
+
+* RFID Module Compatibility: Not all RFID modules are directly compatible with every type of Arduino board. Hardware compatibility issues could arise from differences in voltage levels or communication protocols.
+* Pin Configuration: Mistakes in pin configuration, especially for boards with different layouts like the Leonardo Mini, can result in non-functional setups.
+
+4. Soldering Quality:
+
+* Cold Joints or Dry Joints: Poor soldering can lead to unreliable electrical connections, which might be intermittent or fail under minimal stress.
+* Solder Bridges: Accidental solder bridges between closely spaced pins or pads could create shorts, preventing correct operation.
+
 
 ### How It Works
 1. Setup:
@@ -131,8 +335,46 @@ In order to make the password work seamlessly, the lock screen needs to be disab
 * For detailed instructions, refer to this: https://petri.com/disable-windows-10-lock-screen/
 
 
+_Next Steps: Future enhancements could include exploring more secure communication protocols between the RFID reader and the PC, possibly integrating more advanced cryptographic techniques to safeguard the data transmission_.
+
+### Reflection and Learning
+Throughout the project, challenges such as hardware limitations of the Arduino Uno and the complexities of system integration with Windows emphasized the importance of selecting appropriate tools and understanding the target system’s security mechanisms. The shift to Arduino Pro Micro highlighted a key aspect of engineering projects: the need for flexibility and adaptability in the face of unforeseen technical challenges.
+
+## Further Reading and References:
+For those looking to further explore RFID technology and Arduino-based projects, here are some useful resources:
+
+https://www.arduino.cc/
+
+https://www.rfidjournal.com/
+
+https://www.rfidjournal.com/
 
 
+### Future Developments 
 
+#### Compact Case Design for RFID System Integration
 
+* Overview
+The images provided showcase a compact case designed specifically for an RFID module, which plays a crucial role in your RFID-based access control system for a Windows PC. The design appears to be custom-made, likely using 3D printing technology, to house an RFID module efficiently while ensuring that the device remains portable, protected, and easy to integrate into various environments.
 
+* Design Features and Functional Benefits
+
+Custom Fit: The case is tailored to snugly fit the dimensions of the RFID module, which helps protect the electronic components from physical damage, dust, and static interference that could affect its functionality.
+
+Accessibility: Openings in the case suggest that it allows easy access to the RFID module's ports and connectors, ensuring that cables can be connected and disconnected without removing the module from the case.
+
+Mounting Points: The corners of the case include holes for screws or bolts, which offer options for securely mounting the case to a surface. This feature is particularly useful in setups where stability is crucial, such as entry control systems at doors or gates.
+
+Material: The use of what appears to be a durable plastic or resin indicates that the case is lightweight yet sturdy enough to withstand regular use without adding significant bulk or weight to the device.
+
+Aesthetic and Professional Appearance: The clean and professional design not only provides practical benefits but also enhances the aesthetic appeal of the technology, making it more suitable for visible installation in professional or public environments.
+
+#### Integration with Limited Hardware
+
+Ease of Deployment: Smaller, well-designed cases allow for easier deployment in diverse settings without the need for extensive modifications to existing infrastructure.
+
+Reduced Material Use: Compact designs require less material, which can reduce costs and make the case more environmentally friendly.
+
+Enhanced Portability: A smaller, lightweight case enhances the portability of the RFID system, allowing it to be easily moved or repositioned as needed without requiring significant effort or disruption.
+
+![large_display_WhatsApp_Image_2022-08-08_at_14 58 23](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/7aab5317-10cb-4583-9f83-426fcff39fe6)
