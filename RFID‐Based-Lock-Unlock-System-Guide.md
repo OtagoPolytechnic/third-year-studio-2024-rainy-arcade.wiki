@@ -3,24 +3,10 @@
 This document provides a step-by-step guide to understanding, setting up, and using the RFID-based lock/unlock system integrated with an Arduino. The system uses RFID cards to lock and unlock a screen by simulating keyboard inputs.
 
 
-### Wiring Diagram
+### Wiring Diagram and Hardware used 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
 
-
-### Setup Instructions
-1. Install Arduino IDE:
-Download and install the Arduino IDE from Arduino's official website.
-
-2. Install MFRC522 Library:
-In the Arduino IDE, go to Sketch -> Include Library -> Manage Libraries.... Search for "MFRC522" and install the library.
-
-3. Upload the Code:
-Copy the provided code into the Arduino IDE. Connect your Arduino to your computer using a USB cable and upload the code.
-
-4. Select the Board and make sure select the right port under tools in Arduino IDE 
-
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/b7463488-6c7d-4de2-b12f-99f0c9bfab07)
 
 ### Theoretical Foundations and Technical Challenges
 1. RFID Technology Overview:
@@ -228,6 +214,20 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 
 
 ### Current Feature and How It Works
+
+### Setup Instructions
+1. Install Arduino IDE:
+Download and install the Arduino IDE from Arduino's official website.
+
+2. Install MFRC522 Library:
+In the Arduino IDE, go to Sketch -> Include Library -> Manage Libraries.... Search for "MFRC522" and install the library.
+
+3. Upload the Code:
+Copy the provided code into the Arduino IDE. Connect your Arduino to your computer using a USB cable and upload the code.
+
+4. Select the Board and make sure select the right port under tools in Arduino IDE 
+
+
 1. Setup:
 
 * The setup function initializes the serial communication, keyboard, SPI, and the MFRC522 RFID reader.
