@@ -8,12 +8,12 @@ This document provides a step-by-step guide to understanding, setting up, and us
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
 
 ### Hardware Used
-Arduino Pro Micro (or similar)
-MFRC522 RFID Reader
-RFID Cards
-USB Cable (for programming and power)
-Connecting Wires
-Breadboard 
+* Arduino Pro Micro
+* MFRC522 RFID Reader
+* RFID Cards
+* USB Cable (for programming and power)
+* Connecting Wires
+* Breadboard 
 
 
 ### Theoretical Foundations and Technical Challenges
