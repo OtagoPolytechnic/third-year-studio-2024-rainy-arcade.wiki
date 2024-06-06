@@ -9,6 +9,10 @@ To try and get an Arduino to receive serial data and output it to a matrix of WS
 The code receives two different strings from the serial ports. The colour string starts with a C# (eg. C#FF00BA) and the text begins with T. The C# and T are removed from the string before proceeding. If the Serial string does not begin with either then it is ignored.
 The colour string must proceed first otherwise the text displayed will be the colour of the last string displayed.
 
+## Assembly
+
+There is a 3 pin plug that plugs into the matrix at the top of the cabinet. It can only plug into one end of the matrix. The USB cable must be plugged into the PC in order to get serial data from the application in order for the matrix to display text.
+
 ## Progress
 ![20240328_141611](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/41d65dc5-a205-4d2c-bfe1-064890db64c4)
 
