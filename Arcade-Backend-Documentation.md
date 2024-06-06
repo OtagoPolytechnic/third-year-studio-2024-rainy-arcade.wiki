@@ -33,6 +33,3 @@ This Route will handle Launching the Games it also contains unused code for load
 - We will execute the game from the given path which will have been provided through the request
 - The request will then stay active while the game is in play
 - When the gamecloses it will  reset the boolean so a new game can open.
-
-### AntiMicro Script
-
