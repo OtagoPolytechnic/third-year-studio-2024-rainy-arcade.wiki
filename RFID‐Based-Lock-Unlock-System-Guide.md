@@ -318,6 +318,25 @@ const String cards[] = {
 1. Ensure you are using an Arduino that supports the Keyboard library (e.g., Arduino Pro Micro).
 2. Verify the Keyboard library is correctly included in the code.
 
+### Bug Encountered During Testing at this stage
+
+### Bug Description
+While testing the RFID system with the actual Arduino setup, a bug was encountered where the screen was not locking with an unrecognized card. Additionally, when the screen was locked with a recognized card, it stored the state and unlocked the screen by itself after a few seconds.
+
+### Possible Reason
+The bug was likely caused by improper state management and handling of recognized and unrecognized cards. The system failed to maintain the correct locked state when an unrecognized card was presented and incorrectly transitioned to the unlocked state after a delay.
+
+### Fix
+To address the bug, the state management logic was refined to ensure the system correctly locks and unlocks the screen based on recognized cards. The following changes were made:
+
+Proper State Check:
+
+Added checks to ensure the system correctly transitions between locked and unlocked states based on the presence of recognized cards.
+
+Clear Delay:
+
+Removed any unintended delays that caused the system to unlock by itself.
+
 
 ### Disabling the Lock Screen
 In order to make the password work seamlessly, the lock screen needs to be disabled using the registry. Follow these steps:
