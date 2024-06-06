@@ -7,10 +7,20 @@ USB interfaces: [USB Interface](https://www.jaycar.co.nz/usb-interface-for-joyst
 Joysticks: [Two of these](https://www.jaycar.co.nz/arcade-joystick-with-microswitches/p/SM1052)
 
 # Software used
-When connecting the Joystick button panel, they will appear as joystick's when connected to a PC.\
 To map the joystick and buttons to keyboard buttons or a mouse, [AntiMicroX](https://github.com/AntiMicroX/antimicrox#) - [Download](https://github.com/AntiMicroX/antimicrox/releases)
+AntiMicroX works on the following systems:
+* Windows
+* Flatpak
+* AppImage
+* Debian/Ubuntu
+* Fedora
+* Arch Linux distros
+* OpenSUSE
+
+It is open-source and free, so it is a very interesting tool to use with some strange challenges encountered along the way. 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/0ed4b623-7d7e-4765-b5c8-9ad7d631759d)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/4376a7ed-4206-4b23-8983-91c212f2f496)
 
 ## Relevant issues and pull requests
 
