@@ -227,7 +227,7 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 * Solder Bridges: Accidental solder bridges between closely spaced pins or pads could create shorts, preventing correct operation.
 
 
-### How It Works
+### Current Feature and How It Works
 1. Setup:
 
 * The setup function initializes the serial communication, keyboard, SPI, and the MFRC522 RFID reader.
@@ -272,7 +272,7 @@ const String cards[] = {
 * To store multiple cards, simply add the UIDs of the authorized cards to the cards array as shown above.
 * Ensure each UID is unique and properly formatted.
 
-### Troubleshooting
+### Troubleshooting 
 #### Possible Issues and Solutions
 
 #### RFID Reader Not Detected:
