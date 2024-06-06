@@ -15,6 +15,10 @@ The colour string must proceed first otherwise the text displayed will be the co
 
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/17f17998-0a13-4b41-be2b-eb0682533d9d
 
+### We finally managed to get the game name and the developer to appear on the LED matrix
+
+https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/1d421c58-e983-4670-9a54-7bfcf41fd6cc
+
 
 ## Research
 
