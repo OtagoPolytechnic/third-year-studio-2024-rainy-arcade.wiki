@@ -35,7 +35,9 @@ https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/pull/71
 ![329137422-3946d298-1b3f-4fda-bc91-bf3920c87bbb](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/a6b4e4f7-4a74-4306-a660-993a8bd70fce)
 ![328068129-4bd24d91-3da9-4076-8a9a-cb3868f018b3](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/07a71a47-baa7-4b86-9e17-c90bbadbd133)
 
+# How profiles are loaded
 
+```
 
 ## Issues found
 
