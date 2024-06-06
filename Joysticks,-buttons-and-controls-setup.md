@@ -43,6 +43,7 @@ Pull request for profile loading: [ 67 load profile on anti micro x #71 ](https:
 # How profiles are loaded
 
 ```
+import subprocess
 import time
 import glob
 
