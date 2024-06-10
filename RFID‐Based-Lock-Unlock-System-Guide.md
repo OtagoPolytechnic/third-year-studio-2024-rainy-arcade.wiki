@@ -382,6 +382,16 @@ Removed any unintended delays that caused the system to unlock by itself.
 
 
 ### Disabling the Lock Screen
+
+#### Before 
+
+![windows10-lock-screen-590x332 (1)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/94348b6c-e16d-4bb5-873a-a5a7948aab5e)
+
+#### After
+
+![Image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/c3d50ed0-fedc-4c83-b09c-237e762afca7)
+
+
 In order to make the password work seamlessly, the lock screen needs to be disabled using the registry. Follow these steps:
 
 1. Press Win + R, type regedit, and press Enter to open the Registry Editor.
