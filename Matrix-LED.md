@@ -15,6 +15,8 @@ There is a black rectangle 3 pin plug that plugs into the matrix at the top of t
 
 ### Layout
 ![hardware](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/ec9d8dea-aca9-42c7-8686-c84f1f03a6d1)
+![20240606](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/28a0cb5c-4bcf-47f6-970c-c24a58f99ead)
+
 
 ## Progress
 
