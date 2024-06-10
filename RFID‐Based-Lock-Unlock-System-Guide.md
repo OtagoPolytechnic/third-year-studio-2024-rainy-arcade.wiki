@@ -47,6 +47,10 @@ RFID (Radio-Frequency Identification) technology uses electromagnetic fields to 
 * Connecting Wires
 * Breadboard 
 
+#### The current hardware
+
+![new](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/e7c0c6b1-60c7-4491-8ffa-9602e7a82295)
+
 
 ### Theoretical Foundations and Technical Challenges
 1. RFID Technology Overview:
