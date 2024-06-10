@@ -37,7 +37,8 @@ Pull request for profile loading: [ 67 load profile on anti micro x #71 ](https:
 
 # Configuration
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/c9c29e59-9269-4b31-b87d-0d41d41c2b2e)
-![329137422-3946d298-1b3f-4fda-bc91-bf3920c87bbb](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/a6b4e4f7-4a74-4306-a660-993a8bd70fce)
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/a960bac3-1257-4696-b9dc-8b8c16d803a1)
+
 ![328068129-4bd24d91-3da9-4076-8a9a-cb3868f018b3](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/07a71a47-baa7-4b86-9e17-c90bbadbd133)
 
 # How profiles are loaded
