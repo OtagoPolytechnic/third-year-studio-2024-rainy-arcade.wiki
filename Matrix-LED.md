@@ -13,12 +13,14 @@ The colour string must proceed first otherwise the text displayed will be the co
 
 There is a black rectangle 3 pin plug that plugs into the matrix at the top of the cabinet. It can only plug into one end of the matrix. The USB cable must be plugged into the PC in order to get serial data from the application in order for the matrix to display text. The power cable must also be plugged in as that powers the matrix LED's.
 
+### Layout
+![hardware](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/ec9d8dea-aca9-42c7-8686-c84f1f03a6d1)
+
 ## Progress
 
 ### Initial Prototype
 
 ![20240328_141611](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/41d65dc5-a205-4d2c-bfe1-064890db64c4)
-
 
 https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/104808327/17f17998-0a13-4b41-be2b-eb0682533d9d
 
