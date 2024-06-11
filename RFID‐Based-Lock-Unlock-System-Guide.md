@@ -36,7 +36,7 @@ Implementation Considerations
 
 
 ### Introduction
-Welcome to the RFID-Based Lock/Unlock System for Arcade Machines. This project aims to enhance arcade machine security by integrating an RFID system that allows players to lock and unlock the arcade screen using RFID cards. This guide provides a comprehensive overview of the project, including theoretical foundations, hardware setup, software implementation, troubleshooting, and additional resources for further exploration.
+This project aims to enhance arcade machine security by integrating an RFID system that allows players to lock and unlock the arcade screen using RFID cards. This document outlines the project, including theoretical foundations, hardware setup, software implementation, troubleshooting, and additional resources for future enhancements.
 
 #### Overview of RFID Technology
 RFID (Radio-Frequency Identification) technology uses electromagnetic fields to automatically identify and track tags attached to objects. In the context of arcade machines, RFID cards serve as authentication devices to grant or deny access, providing a seamless and secure experience for players.
