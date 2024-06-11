@@ -1,3 +1,9 @@
+## Why add an RFID scanner to an arcade machine?
+
+The Client asked for a way to add tokens to games like you would add coins to a standard arcade machine. The ability to allow a game to be played if the token is valid is a system that is programmed in at the game dev level. However the hardware element of this would be a coin slot mechanism or its modern alternative.
+
+An RFID system would allow the client to use student cards as an existing system of who can and cannot access the machine. The RFID unit can be tied to the systems password, meaning it can be locked or unlocked by a select few people, with the possibility for a future feature of an admin card being able to add the previously mentioned tokens or plays to a game by swiping an authorized card. 
+
 ### Intial Research on RFID 
 **Library for RFID**- https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
 
