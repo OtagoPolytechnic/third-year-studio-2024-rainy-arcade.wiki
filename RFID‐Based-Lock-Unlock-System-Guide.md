@@ -72,8 +72,6 @@ Implementation Considerations
 * Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
 * Security Risks of Simulated Keystrokes: Using RFID to input a password via simulated keystrokes presents potential security risks, including vulnerability to intercepting the password. This necessitated a careful approach to ensure that the system remained secure against potential cyber threats.
 
-
-## Initial code and Working with the Arduino Uno 
 ### Code at this stage 
 
 ```
@@ -256,9 +254,7 @@ https://www.youtube.com/watch?v=FOpnDeJXLEA
 2. Iterative Testing and Feedback: The project evolved through continuous testing and feedback, adjusting the approach as new information and challenges emerged. This iterative process was vital in refining the integration of RFID technology with PC security mechanisms.
 
 
-### Additional Experiments with Arduino Leonardo Mini and Hardware Challenges
-
-#### Experimentation with Arduino Leonardo Mini
+## Experimentation with Arduino Leonardo Mini
 
 As part of the ongoing exploration to enhance the RFID-based access control system, an attempt was made to integrate an Arduino Leonardo Mini. This variant was chosen for its USB capabilities, similar to the Arduino Leonardo but in a more compact form factor, which theoretically supports keyboard emulation out of the box.
 
@@ -302,14 +298,6 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 
 ## Current Feature and How It Works
 ### Hardware and Wiring Setup
-
-### Hardware Used
-* Arduino Pro Micro
-* MFRC522 RFID Reader
-* RFID Cards
-* USB Cable (for progra### Hardware and Wiring Setup
-
-### Hardware Used
 * Arduino Pro Micro
 * MFRC522 RFID Reader
 * RFID Cards
@@ -320,15 +308,15 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
 
-#### The current hardware
+### The current hardware
 
 ![new](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/e7c0c6b1-60c7-4491-8ffa-9602e7a82295)
 
-#### Assembling the pins if disconnected 
+### Assembling the pins if disconnected 
 
 ![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/220c6279-404b-4a98-80dd-439f3e92cb70)
 
-#### Setup Instructions
+### Setup Instructions
 1. Install Arduino IDE:
 Download and install the Arduino IDE from Arduino's official website.
 
