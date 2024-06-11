@@ -1,13 +1,20 @@
+
+## Introduction
+
+This project aims to enhance arcade machine security by integrating an RFID system that allows players to lock and unlock the arcade screen using RFID cards. This document outlines the project, including theoretical foundations, hardware setup, software implementation, troubleshooting, and additional resources for future enhancements.
+
 ## Why add an RFID scanner to an arcade machine?
 
-The Client asked for a way to add tokens to games like you would add coins to a standard arcade machine. The ability to allow a game to be played if the token is valid is a system that is programmed in at the game dev level. However the hardware element of this would be a coin slot mechanism or its modern alternative.
+The client asked for a way to add tokens to games like you would add coins to a standard arcade machine. The ability to allow a game to be played if the token is valid is a system programmed at the game development level. However, the hardware element would be a coin slot mechanism or its modern alternative.
 
-An RFID system would allow the client to use student cards as an existing system of who can and cannot access the machine. The RFID unit can be tied to the systems password, meaning it can be locked or unlocked by a select few people, with the possibility for a future feature of an admin card being able to add the previously mentioned tokens or plays to a game by swiping an authorized card. 
+An RFID system allows the client to use student cards as an existing system of who can and cannot access the machine. The RFID unit can be tied to the system's password, meaning it can be locked or unlocked by a select few people, with the possibility for a future feature of an admin card being able to add tokens or plays to a game by swiping an authorized card.
 
 ### Intial Research on RFID 
-**Library for RFID**- https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
+**Library for RFID**: 
 
-https://parafait.com/blog/rfid-solutions-for-fecs-arcades/
+* https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
+
+* https://parafait.com/blog/rfid-solutions-for-fecs-arcades/
 
 #### User Authentication and Access Control
 * RFID for Players: Players can use RFID tokens as a means of identification and access control. Each player gets a unique RFID token that can be used to log into the arcade machine, allowing the system to track their scores, game progress, and credits.
@@ -35,31 +42,11 @@ Implementation Considerations
 * User Interface: Design the arcade machines’ user interface to seamlessly integrate with RFID functionality, ensuring a user-friendly experience.
 
 
-### Introduction
-This project aims to enhance arcade machine security by integrating an RFID system that allows players to lock and unlock the arcade screen using RFID cards. This document outlines the project, including theoretical foundations, hardware setup, software implementation, troubleshooting, and additional resources for future enhancements.
-
-#### Overview of RFID Technology
-RFID (Radio-Frequency Identification) technology uses electromagnetic fields to automatically identify and track tags attached to objects. In the context of arcade machines, RFID cards serve as authentication devices to grant or deny access, providing a seamless and secure experience for players.
-
-### Wiring Diagram and Hardware used 
-
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
-
-### Hardware Used
-* Arduino Pro Micro
-* MFRC522 RFID Reader
-* RFID Cards
-* USB Cable (for programming and power)
-* Connecting Wires
-* Breadboard 
-
-#### The current hardware
-
-![new](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/e7c0c6b1-60c7-4491-8ffa-9602e7a82295)
-
-#### Assembling the pins if disconnected 
-
-![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/220c6279-404b-4a98-80dd-439f3e92cb70)
+## Implementation Considerations
+* RFID Readers: Install RFID readers on each arcade machine to read the tokens.
+* Software Integration: Develop or integrate software that can communicate with the RFID system to handle authentication, payments, progress tracking, and analytics.
+* Security: Ensure that the RFID system is secure, protecting user data and preventing unauthorized access or fraud.
+* User Interface: Design the arcade machines’ user interface to seamlessly integrate with RFID functionality, ensuring a user-friendly experience.
 
 ### Theoretical Foundations and Technical Challenges
 1. RFID Technology Overview:
@@ -85,7 +72,27 @@ RFID (Radio-Frequency Identification) technology uses electromagnetic fields to 
 * Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
 * Security Risks of Simulated Keystrokes: Using RFID to input a password via simulated keystrokes presents potential security risks, including vulnerability to intercepting the password. This necessitated a careful approach to ensure that the system remained secure against potential cyber threats.
 
+### Hardware and Wiring Setup
 
+### Hardware Used
+* Arduino Pro Micro
+* MFRC522 RFID Reader
+* RFID Cards
+* USB Cable (for programming and power)
+* Connecting Wires
+* Breadboard 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/20488b13-5de1-4058-89c2-a076d7e0709e)
+
+#### The current hardware
+
+![new](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/e7c0c6b1-60c7-4491-8ffa-9602e7a82295)
+
+#### Assembling the pins if disconnected 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/220c6279-404b-4a98-80dd-439f3e92cb70)
+
+## Initial code and Working with the Arduino Uno 
 ### Code at this stage 
 
 ```
