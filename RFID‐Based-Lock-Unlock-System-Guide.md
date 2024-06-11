@@ -79,9 +79,6 @@ RFID (Radio-Frequency Identification) technology uses electromagnetic fields to 
 * Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
 * Security Risks of Simulated Keystrokes: Using RFID to input a password via simulated keystrokes presents potential security risks, including vulnerability to intercepting the password. This necessitated a careful approach to ensure that the system remained secure against potential cyber threats.
 
-### Decision-Making Process
-1. Research and Community Engagement: Extensive research into existing technologies, combined with insights from community forums and existing documentation, guided the transition from Arduino Uno to Pro Micro. This shift was crucial for achieving the project goals within the technical limitations encountered.
-2. Iterative Testing and Feedback: The project evolved through continuous testing and feedback, adjusting the approach as new information and challenges emerged. This iterative process was vital in refining the integration of RFID technology with PC security mechanisms.
 
 ### Code at this stage 
 
@@ -213,6 +210,45 @@ void deniedBeep() {
 
 _This script effectively leverages the capabilities of the Arduino and MFRC522 RFID module to manage access control. This implementation showcases the practical application of RFID technology in security systems and the potential complexities involved in integrating hardware with specific software functions like direct system control_.
 
+### Python Script
+```
+import serial
+import time
+
+# Set up the serial connection
+ser = serial.Serial('COM3', 9600)  # Replace 'COM3' with your Arduino's COM port
+
+def read_from_serial():
+    while True:
+        if ser.in_waiting > 0:
+            line = ser.readline().decode('utf-8').rstrip()
+            print(line)
+
+def send_to_serial(command):
+    ser.write(command.encode())
+
+# Example of reading from the serial monitor
+try:
+    read_from_serial()
+except KeyboardInterrupt:
+    ser.close()
+    print("Serial connection closed.")
+
+# Example of sending a command to the Arduino
+send_to_serial('YOUR_COMMAND_HERE')
+```
+
+#### Use cases
+
+* Monitoring Serial Output: You can use this script to read and print data sent from the Arduino to the serial monitor. This is helpful for debugging and verifying that the Arduino is working as expected.
+* Sending Commands: You can send commands from the Python script to the Arduino. This can be useful for testing how the Arduino responds to different inputs.
+
+_### **Notes**
+
+* Make sure you have the pyserial library installed. You can install it using pip install pyserial.
+* Replace 'COM3' with the actual COM port your Arduino is connected to. You can find the COM port number in the Arduino IDE under Tools -> Port.
+* This script runs in an infinite loop until you interrupt it (e.g., by pressing Ctrl+C).
+
 ### References used at this stage:
 
 https://www.youtube.com/watch?v=reVaTPJBcaQ&list=WL&index=38
@@ -220,6 +256,10 @@ https://www.youtube.com/watch?v=reVaTPJBcaQ&list=WL&index=38
 https://www.youtube.com/watch?v=Vd0F0XHzchY&t=107s
 
 https://www.youtube.com/watch?v=FOpnDeJXLEA
+
+### Decision-Making Process
+1. Research and Community Engagement: Extensive research into existing technologies, combined with insights from community forums and existing documentation, guided the transition from Arduino Uno to Pro Micro. This shift was crucial for achieving the project goals within the technical limitations encountered.
+2. Iterative Testing and Feedback: The project evolved through continuous testing and feedback, adjusting the approach as new information and challenges emerged. This iterative process was vital in refining the integration of RFID technology with PC security mechanisms.
 
 
 ### Additional Experiments with Arduino Leonardo Mini and Hardware Challenges
