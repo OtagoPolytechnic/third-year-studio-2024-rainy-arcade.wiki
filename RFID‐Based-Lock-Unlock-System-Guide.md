@@ -51,6 +51,9 @@ RFID (Radio-Frequency Identification) technology uses electromagnetic fields to 
 
 ![new](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/e7c0c6b1-60c7-4491-8ffa-9602e7a82295)
 
+#### Assembling the pins if disconnected 
+
+![image](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/220c6279-404b-4a98-80dd-439f3e92cb70)
 
 ### Theoretical Foundations and Technical Challenges
 1. RFID Technology Overview:
