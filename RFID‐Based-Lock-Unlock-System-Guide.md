@@ -373,7 +373,7 @@ const String cards[] = {
 * To store multiple cards, simply add the UIDs of the authorized cards to the cards array as shown above.
 * Ensure each UID is unique and properly formatted.
 
-### Troubleshooting 
+### Troubleshooting if needed 
 #### Possible Issues and Solutions
 
 #### RFID Reader Not Detected:
