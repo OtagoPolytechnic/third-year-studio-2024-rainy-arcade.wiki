@@ -474,7 +474,7 @@ https://www.rfidjournal.com/
 
 ### Future Developments 
 
-#### Compact Case Design for RFID System Integration
+#### Compact Case Design for RFID System Integration  ``` https://www.thingiverse.com/thing:5453486```
 
 * Overview
 The images provided showcase a compact case designed specifically for an RFID module, which plays a crucial role in your RFID-based access control system for a Windows PC. The design appears to be custom-made, likely using 3D printing technology, to house an RFID module efficiently while ensuring that the device remains portable, protected, and easy to integrate into various environments.
