@@ -272,9 +272,12 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 * Components Used: Arduino Leonardo Mini, 10k ohm resistors, a buzzer, and LEDs.
 * Configuration: The buzzer was connected with appropriate resistors to manage the current and voltage levels, ensuring it operated within safe parameters.
 
+![Image (2)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/71afbd66-c7bb-4598-b412-4e6576f2f62a)
+
+
 ![Image (1)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/717a1c7a-a2ff-4c1b-950f-a058b73f5640)
 
-![Image (1)](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/667d1f82-17bf-4f63-8a51-ed812a017e1d)
+
 
 ### Observations and Challenges
 1. Buzzer Functionality: The buzzer was successfully activated, indicating that the Arduino Leonardo Mini was capable of providing adequate power and handling basic output operations.
