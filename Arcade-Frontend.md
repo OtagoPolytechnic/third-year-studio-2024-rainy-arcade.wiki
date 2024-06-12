@@ -32,7 +32,7 @@ Styling was themed on the modern take of the "80s arcade" look, with plenty of n
 There were a few premade carousel designs by they were very difficult to work with.
 https://codepen.io/jh3y/pen/PovoorJ
 
-The neon title image was made up in photoshop. It is a PNG so can be scaled without pixelation.
+The neon title image was made up in photoshop. It is a PNG so can be scaled without pixelation. I used part of the tutorial found [here](https://design.tutsplus.com/tutorials/how-to-create-a-realistic-neon-light-text-effect-in-adobe-photoshop--cms-23250).
 
 ![89b9dbb6-41e8-45b0-ad73-396c616198f7](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/83677423/8bcc9d1c-e4bf-4ba8-939d-e018f3121e5f)
 
@@ -105,7 +105,7 @@ All of these images are from the production staging, meaning they are still bein
 
 ## App.css
 
-The choice for a separate style sheet over inline styling was a choice of familiarity. The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect.
+The choice for a separate style sheet over inline styling was a choice of familiarity. The styling for the project contains some neat animations, such and the flickering of the borders and text to produce a neon light effect, the how-to can be found [here](https://css-tricks.com/how-to-create-neon-text-with-css/).
 
 ### @Import
 the only @import is for a google font, "AudioWide" which is the header font and age select.
