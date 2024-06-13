@@ -29,6 +29,7 @@ This was chosen in the end due to its low cost and easy coding. There are neopix
 The code receives two different strings from the serial ports. The colour string starts with a C# (eg. C#FF00BA) and the text begins with T. The C# and T are removed from the string before proceeding. If the Serial string does not begin with either then it is ignored.
 The colour string must proceed first otherwise the text displayed will be the colour of the last string displayed.
 The Baud rate is 115200 baud and there is a serial timeout of 500ms. This means that there must be a pause of at least 500ms between each serial command sent to the Arduino. 
+At this stage the brightness is hard set in the [code](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/blob/ac2c31c4959df9cc54cfa1fb66f4e0c7f3e0cb33/led-marquee-ws28xx/showcase/neomatrix.ino#L6).
 
 ## Assembly
 
