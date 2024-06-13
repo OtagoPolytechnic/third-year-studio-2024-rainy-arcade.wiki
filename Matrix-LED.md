@@ -6,7 +6,7 @@ To display text on an eye catching display for the arcade cabinet.
 
 ## Process
 
-We proposed different ideas including a TV, [LCD screens](https://www.aliexpress.com/item/1005004590618405.html?src=google), prebuilt LED matrixes.
+We proposed different ideas including a TV, [LCD screens](https://www.aliexpress.com/item/1005004590618405.html), prebuilt LED matrixes.
 
 ### TV
 
