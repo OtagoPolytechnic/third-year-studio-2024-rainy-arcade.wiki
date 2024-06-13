@@ -2,7 +2,27 @@
 
 ## Goal
 
-To try and get an Arduino to receive serial data and output it to a matrix of WS2812 LED's.
+To display text on an eye catching display for the arcade cabinet.
+
+## Process
+
+We proposed different ideas including a TV, [LCD screens](https://www.aliexpress.com/item/1005004590618405.html?src=google), prebuilt LED matrixes.
+
+### TV
+
+The idea of the TV was quickly thrown out due to its size and practicality.
+
+### LCD Screen
+
+This would have been possible but due to the cost this was not looked at.
+
+### Prebuilt LED matrix
+
+The Polytech does have some LED matrix panels. These are single colour (red) and it would have involved cables being made up and a separate microcontroller controlling the matrix panels. 
+
+### WS2812 LED strips
+
+This was chosen in the end due to its low cost and easy coding. There are neopixel libraries available for the Ardunio family of microcontrollers.
 
 ## Coding
 
