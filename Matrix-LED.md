@@ -36,7 +36,7 @@ The Baud rate is 115200 baud and there is a serial timeout of 500ms. This means 
 - The USB cable must be plugged into the PC in order to get serial data from the application in order for the matrix to display text. The format is "C#000000" for the colour of the text, "TXXXXXXXXX" for the text to be displayed.
 - The power cable must also be plugged in as that powers the matrix LED's.
 
-If you wish to display a fixed message for demonstration purposes, there is a sample script [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/blob/main/led-marquee-ws28xx/showcase/showcase.ino). The text displayed is [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/blob/ac2c31c4959df9cc54cfa1fb66f4e0c7f3e0cb33/led-marquee-ws28xx/showcase/showcase.ino#L47).
+If you wish to display a fixed message for demonstration purposes, there is a sample script [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/blob/main/led-marquee-ws28xx/showcase/showcase.ino). The text displayed is [here](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/blob/ac2c31c4959df9cc54cfa1fb66f4e0c7f3e0cb33/led-marquee-ws28xx/showcase/showcase.ino#L47). The text colour is randomly chosen.
 
 ### Layout
 ![hardware](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/4483969/ec9d8dea-aca9-42c7-8686-c84f1f03a6d1)
