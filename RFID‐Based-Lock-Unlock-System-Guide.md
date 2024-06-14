@@ -295,6 +295,53 @@ As part of the ongoing exploration to enhance the RFID-based access control syst
 * Cold Joints or Dry Joints: Poor soldering can lead to unreliable electrical connections, which might be intermittent or fail under minimal stress.
 * Solder Bridges: Accidental solder bridges between closely spaced pins or pads could create shorts, preventing correct operation.
 
+### Code at this stage 
+```
+#include <SPI.h>
+#include <MFRC522.h>
+ 
+#define SS_PIN 10
+#define RST_PIN 9
+#define MISO_PIN A1
+#define MOSI_PIN 11
+#define SCK_PIN 13
+ 
+MFRC522 mfrc522(SS_PIN, RST_PIN);   // Create MFRC522 instance
+ 
+void setup() {
+  Serial.begin(9600);               // Initialize serial communications with the PC
+  while (!Serial);                  // Wait for serial port to be available
+  pinMode(MISO_PIN, INPUT);         // Manually set MISO pin as input
+  pinMode(MOSI_PIN, OUTPUT);        // Manually set MOSI pin as output
+  pinMode(SCK_PIN, OUTPUT);         // Manually set SCK pin as output
+  SPI.begin();                      // Init SPI bus
+  mfrc522.PCD_Init();               // Init MFRC522 card
+  Serial.println("Scan an RFID card to see its UID...");
+}
+ 
+void loop() {
+  // Look for new cards
+  if (!mfrc522.PICC_IsNewCardPresent()) {
+    return;
+  }
+ 
+  // Select one of the cards
+  if (!mfrc522.PICC_ReadCardSerial()) {
+    return;
+  }
+ 
+  // Print the UID of the card
+  Serial.print("Card UID: ");
+  for (byte i = 0; i < mfrc522.uid.size; i++) {
+    Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");
+    Serial.print(mfrc522.uid.uidByte[i], HEX);
+  }
+  Serial.println();
+ 
+  // Halt PICC
+  mfrc522.PICC_HaltA();
+}
+```
 
 ## Current Feature and How It Works
 ### Hardware and Wiring Setup
