@@ -49,7 +49,7 @@ _Note: Elise wanted a poster for Arcade project, needs to be a team discussion o
 
 
 # Sprint 6 Retrospective
-#### Teamwork - 
+**Processes** - Everyone should finish  tidying up the issues and document all the features in wiki. 
 
 
  
