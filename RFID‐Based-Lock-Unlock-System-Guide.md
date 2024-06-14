@@ -588,3 +588,5 @@ Reduced Material Use: Compact designs require less material, which can reduce co
 Enhanced Portability: A smaller, lightweight case enhances the portability of the RFID system, allowing it to be easily moved or repositioned as needed without requiring significant effort or disruption.
 
 ![large_display_WhatsApp_Image_2022-08-08_at_14 58 23](https://github.com/OtagoPolytechnic/third-year-studio-2024-rainy-arcade/assets/64877434/7aab5317-10cb-4583-9f83-426fcff39fe6)
+
+#### Next steps would be to implement adding cards automatically without having to hard code and to hash the computer password.
