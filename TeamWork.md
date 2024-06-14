@@ -38,3 +38,7 @@ Ramandeep- This week is all about finishing and tidy up work. Also, need to star
 
 * We need to make a poster for Arcade Project and needs a team discussion on it (Requested by Elise). 
 * Needs to rearrange wiki pages and some of them needs more Explanation. 
+
+## Week 14 
+
+Ramandeep- Finish wiki documentation 
