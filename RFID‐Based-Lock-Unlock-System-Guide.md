@@ -59,6 +59,39 @@ Implementation Considerations
 * Arduino Uno Limitations: Initially, Arduino Uno was chosen for its accessibility and popularity. However, Uno's lack of USB-HID (Human Interface Device) support posed a significant challenge. USB-HID support is crucial for emulating keyboard inputs directly to a PC, which is a straightforward method to lock or unlock a machine.
 * Switch to Arduino Pro Micro: The Arduino Pro Micro was selected for its native USB capabilities, allowing it to emulate a keyboard without additional hardware. This board supports the Keyboard.h library, enabling it to send keystrokes directly to the PC, crucial for inputting the lock/unlock commands.
 
+### code at this stage
+```
+int push = 0;
+int button = 7;
+int ledr = 13;
+int ledg = 12; 
+const char code[8] = "unlock"; //string for computer password
+
+void setup() {
+  Serial.begin (9600); //begin watching serial 
+  pinMode (button, INPUT);
+  pinMode (ledr, OUTPUT);
+  pinMode (ledg, OUTPUT);
+}
+
+void loop() {
+  push = digitalRead(button); //constantly check to see if the button is pushed
+  if (push == HIGH) { //if the button is pushed..
+    Serial.write(code); //write the password...
+    digitalWrite (ledr, LOW); //turn the red LED off and...
+    digitalWrite (ledg, HIGH); //turn the green LED on and lastly,
+    delay (250); //wait 250ms and restart.
+  }
+  else { //if the button is not pushed...
+    digitalWrite (ledr, HIGH); //turn the red LED on,
+    digitalWrite (ledg, LOW); //turn the green LED off,
+    delay (100);
+    digitalWrite (ledr, LOW); //blink the red LED until the button is pressed.
+    delay (100);
+  }
+} 
+```
+
 3. Software Implementation Challenges:
 
 * Device Firmware Upgrade (DFU) Mode: Encountering issues with DFU mode highlighted the complexities of modifying firmware. DFU mode is essential for reprogramming devices like the Arduino to perform tasks beyond their standard capabilities, such as emulating a keyboard.
@@ -72,7 +105,7 @@ Implementation Considerations
 * Windows Integration: Integrating with Windows operating systems involved navigating various security protocols that Windows enforces to prevent unauthorized access. This includes managing permissions and ensuring that simulated keyboard strokes do not trigger security alerts.
 * Security Risks of Simulated Keystrokes: Using RFID to input a password via simulated keystrokes presents potential security risks, including vulnerability to intercepting the password. This necessitated a careful approach to ensure that the system remained secure against potential cyber threats.
 
-### Code at this stage 
+### Full Code at this stage with Arduino Uno along with a python script
 
 ```
 #include <SPI.h>
